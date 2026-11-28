@@ -685,6 +685,49 @@ a:hover { text-decoration: underline; }
     margin: 22px 0 16px;
 }
 
+/* The four promises at the top, as app-style rows with an icon */
+.policy ul.policy-glance { display: grid; gap: 10px; margin: 0 0 28px; }
+.policy .policy-glance li {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 16px 18px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-2);
+    box-shadow: var(--card-shadow);
+}
+.policy .policy-glance li::before { display: none; }
+.policy .policy-glance i {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: var(--jb-green-ink);
+    background: var(--jb-green-tint);
+}
+/* Contents, two columns where there's room */
+.policy-toc {
+    margin: 0 0 12px;
+    padding: 18px 22px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+}
+.policy-toc b { display: block; margin-bottom: 8px; color: var(--heading); }
+.policy-toc ol { margin: 0; padding-left: 1.4em; columns: 2 16em; column-gap: 32px; }
+.policy-toc li { padding: 3px 0; break-inside: avoid; }
+.policy-toc li::before { display: none; }
+.policy h2 { scroll-margin-top: 90px; }
+.policy h2 .soon { margin-left: 6px; vertical-align: 3px; }
+/* Services table: scrolls inside itself on a phone */
+.policy-table-wrap { overflow-x: auto; margin: 0 0 18px; }
+.policy-table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: .92rem; }
+.policy-table th,
+.policy-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--border); }
+.policy-table thead th { border-top: none; color: var(--heading); font-weight: 700; }
+.policy-table tbody th { color: var(--text); font-weight: 700; white-space: nowrap; }
+
 /* ---------------- PER-APP THEMES ----------------
    Give <body> (or any element) one of these classes to set its accent.
    Add a new theme here when you add a new app. */

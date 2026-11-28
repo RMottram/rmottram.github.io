@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="/assets/juicebox/juicebox-logo.png">
     <title>JuiceBox | Privacy Policy</title>
-    <meta name="description" content="How JuiceBox handles your EV charging data. Your data stays on your device and in your own iCloud account. No selling, no advertisers.">
+    <meta name="description" content="How JuiceBox handles your data: your charging data stays on your device and in your own iCloud, analytics are anonymous and can be turned off, and no account, ads or tracking.">
 
     <link rel="canonical" href="https://rmottram.github.io/juicebox-privacy">
 
@@ -13,7 +13,7 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://rmottram.github.io/juicebox-privacy">
     <meta property="og:title" content="JuiceBox | Privacy Policy">
-    <meta property="og:description" content="How JuiceBox handles your EV charging data. Your data stays on your device and in your own iCloud account. No selling, no advertisers.">
+    <meta property="og:description" content="How JuiceBox handles your data: your charging data stays on your device and in your own iCloud, analytics are anonymous and can be turned off, and no account, ads or tracking.">
     <meta property="og:image" content="https://rmottram.github.io/assets/og/juicebox-og.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
     <!-- Twitter / X card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JuiceBox | Privacy Policy">
-    <meta name="twitter:description" content="How JuiceBox handles your EV charging data. Your data stays on your device and in your own iCloud account. No selling, no advertisers.">
+    <meta name="twitter:description" content="How JuiceBox handles your data: your charging data stays on your device and in your own iCloud, analytics are anonymous and can be turned off, and no account, ads or tracking.">
     <meta name="twitter:image" content="https://rmottram.github.io/assets/og/juicebox-og.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/cd101d4302.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
-    <link rel="stylesheet" href="css/app.css?v=20261119">
+    <link rel="stylesheet" href="css/app.css?v=20261127">
 
     <!-- Browser chrome follows the canvas, as the app's does -->
     <meta name="theme-color" content="#F2F0EB" media="(prefers-color-scheme: light)">
@@ -60,11 +60,12 @@
             <span>JuiceBox</span>
         </a>
         <div class="nav-links">
-            <a href="juicebox.html#how-it-works">How it works</a>
-            <a href="juicebox.html#features">Features</a>
-            <a href="juicebox.html#screens">Screens</a>
-            <a href="juicebox.html#pricing">Pricing</a>
-            <a href="juicebox.html#faq">FAQ</a>
+            <a href="juicebox.html#how-it-works"><i class="fas fa-plug" aria-hidden="true"></i><span>How it works</span></a>
+            <a href="juicebox.html#why"><i class="fas fa-balance-scale" aria-hidden="true"></i><span>Why</span></a>
+            <a href="juicebox.html#features"><i class="fas fa-th-large" aria-hidden="true"></i><span>Features</span></a>
+            <a href="juicebox.html#screens"><i class="fas fa-mobile-alt" aria-hidden="true"></i><span>Screens</span></a>
+            <a href="juicebox.html#pricing"><i class="fas fa-tag" aria-hidden="true"></i><span>Pricing</span></a>
+            <a href="juicebox.html#faq"><i class="fas fa-question-circle" aria-hidden="true"></i><span>FAQ</span></a>
         </div>
     </nav>
 
@@ -72,9 +73,9 @@
     <header class="hero hero--flush">
         <h1 data-aos="fade-up">Privacy Policy</h1>
         <p class="tagline" data-aos="fade-up" data-aos-delay="60">
-            Your charging data is yours. It lives on your device and, optionally, in your own iCloud account.
+            Your charging data is yours. It lives on your device and in your own iCloud, and there's no account to make.
         </p>
-        <p class="policy-updated" data-aos="fade-up" data-aos-delay="120">Last updated: 21 August 2026</p>
+        <p class="policy-updated" data-aos="fade-up" data-aos-delay="120">Last updated: 27 November 2026</p>
     </header>
 
     <!-- POLICY -->
@@ -82,47 +83,172 @@
         <div class="app-wrap">
             <div class="prose policy">
 
-                <h2>Overview</h2>
-                <p>JuiceBox is an EV charging tracker built with your privacy in mind. Your charging data is yours, it lives on your device and, optionally, in your personal iCloud account. We do not sell your data, and we do not share it with advertisers.</p>
-
-                <h2>What data we collect</h2>
-                <h3>Data you provide (stored on device &amp; iCloud)</h3>
-                <p>The following data is entered by you and stored locally using SwiftData. If you are a JuiceBox Pro subscriber, this data is also synced to your personal iCloud account via CloudKit:</p>
-                <ul>
-                    <li><strong>Vehicle information</strong> — make, model, battery capacity, driver name, and an optional photo.</li>
-                    <li><strong>Charging sessions</strong> — date, location type (home or public), starting charge level, charge level reached, energy added (kWh), where you read the energy used data (in-car display, charger's app/screen or energy provider invoice), charging speed, cost per kWh, and optional odometer reading.</li>
+                <h2 id="at-a-glance">At a glance</h2>
+                <ul class="policy-glance">
+                    <li><i class="fas fa-user-slash" aria-hidden="true"></i><span><strong>No account.</strong> You never sign up or give us your name or email to use JuiceBox.</span></li>
+                    <li><i class="fas fa-mobile-alt" aria-hidden="true"></i><span><strong>Your data stays yours.</strong> Your vehicles, charges and expenses are stored on your device and, if you use iCloud, in your own private iCloud. We can't see them.</span></li>
+                    <li><i class="fas fa-chart-bar" aria-hidden="true"></i><span><strong>Anonymous analytics you can turn off.</strong> Usage events and session recordings help improve the app. They aren't linked to who you are, and one switch turns them off.</span></li>
+                    <li><i class="fas fa-ban" aria-hidden="true"></i><span><strong>No ads, no tracking, no selling.</strong> JuiceBox has no adverts, doesn't track you across other apps or websites, and never sells your data.</span></li>
                 </ul>
-                <p class="policy-callout">This data never leaves Apple's infrastructure (your device and your iCloud account) and is not accessible to us.</p>
 
-                <h2>Analytics</h2>
-                <p>To understand how the app is used and improve it, we collect anonymous, non-identifiable usage events via PostHog. These events include things like:</p>
+                <nav class="policy-toc" aria-label="Contents">
+                    <b>Contents</b>
+                    <ol>
+                        <li><a href="#who">Who we are</a></li>
+                        <li><a href="#your-data">Your charging data</a></li>
+                        <li><a href="#icloud">iCloud sync and backup</a></li>
+                        <li><a href="#on-device">What happens on your device</a></li>
+                        <li><a href="#location">Location and weather</a></li>
+                        <li><a href="#analytics">Analytics and session recordings</a></li>
+                        <li><a href="#subscriptions">Subscriptions</a></li>
+                        <li><a href="#feature-requests">Feature requests</a></li>
+                        <li><a href="#reports">Shared reports</a></li>
+                        <li><a href="#internet">Other internet connections</a></li>
+                        <li><a href="#services">Services at a glance</a></li>
+                        <li><a href="#legal">Legal basis and where data goes</a></li>
+                        <li><a href="#deletion">Keeping and deleting data</a></li>
+                        <li><a href="#rights">Your rights</a></li>
+                        <li><a href="#changes">Children and changes</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ol>
+                </nav>
+
+                <h2 id="who">1. Who we are</h2>
+                <p>JuiceBox is made by Ryan Mottram, an independent developer in the United Kingdom, who is responsible for your data under UK data protection law. "We" and "us" in this policy mean JuiceBox and its developer.</p>
+
+                <h2 id="your-data">2. Your charging data</h2>
+                <p>Everything you enter in JuiceBox is stored with Apple's SwiftData on your device. This includes:</p>
                 <ul>
-                    <li>Actions taken in the app (e.g. session logged, vehicle added, tab viewed, tool used).</li>
-                    <li>Feature interactions (e.g. AI prediction tapped, import/export used, paywall viewed).</li>
-                    <li>App settings changes (e.g. appearance preference, notifications toggled).</li>
+                    <li><strong>Vehicles</strong>: make, model, battery capacity and type, the driver's name if you add one, an optional photo, and how the car looks in the app.</li>
+                    <li><strong>Charging sessions</strong>: date and time, home or public, battery levels, kWh added, charging speed, price per kWh, peak, off-peak, solar and home battery splits, free charges, odometer readings and, with TempSense, the temperature during the charge.</li>
+                    <li><strong>Running costs</strong>: expenses, monthly payments, tyres and tyre rotations, notes you add, and due dates for your MOT, service, road tax, insurance, warranties and other renewals.</li>
+                    <li><strong>Battery tests</strong>: results you add, with any photo or PDF you attach.</li>
+                    <li><strong>Settings</strong>: your electricity tariff, off-peak hours, solar and home battery, fuel prices to compare with, and the name and employer you put on reimbursement reports.</li>
                 </ul>
-                <p>PostHog is self-hostable and privacy-focused. You can review PostHog's privacy practices at <a href="https://posthog.com/privacy" target="_blank" rel="noopener">posthog.com/privacy</a>.</p>
+                <p class="policy-callout">We don't run any servers that store your charging data, and we can't see it. It stays on your devices and in your own iCloud.</p>
 
-                <h2>Subscription data</h2>
-                <p>If you purchase JuiceBox Pro, your subscription is managed through Apple's App Store and processed by RevenueCat. RevenueCat handles purchase verification and entitlement management. We do not see or store your payment information. RevenueCat's privacy policy applies to purchase-related data.</p>
+                <h2 id="icloud">3. iCloud sync and backup</h2>
+                <p>If you're signed in to iCloud, JuiceBox keeps your charging data in your own <strong>private iCloud database</strong> using Apple's CloudKit. This keeps it backed up and up to date on your iPhone, iPad and Apple Watch. Some settings, such as your tariff, TempSense home and analytics choice, sync through iCloud too, so you only set them once.</p>
+                <p>Your private iCloud database belongs to your Apple Account and is covered by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's privacy policy</a>. We can't read it. To stop syncing, turn off JuiceBox under Settings &gt; [your name] &gt; iCloud on your iPhone. JuiceBox then keeps your data on that device only.</p>
+                <p>When data changes in iCloud, Apple's push notification service tells your other devices to fetch it. These are silent messages between your own devices.</p>
 
-                <h2>Notifications</h2>
-                <p>If you grant permission, JuiceBox will send you local notifications reminding you about logging your sessions and when your next charging session is predicted, based on your charging history. These predictions are generated entirely on-device using Core ML. No data is sent to any server to generate them. You can disable notifications at any time in Settings &gt; Notifications.</p>
+                <h2 id="on-device">4. What happens on your device</h2>
+                <h3>Predictions and calculations</h3>
+                <p>Charge predictions, cost estimates, battery health, forecasts, JuiceLog round-ups and every other figure are worked out on your device with Apple's Core ML and JuiceBox's own code. Nothing is sent to a server to work them out.</p>
+                <h3>Camera and photos</h3>
+                <ul>
+                    <li><strong>Camera</strong>: used only when you take a photo of your car or scan a charger's screen. The scanner reads the screen's text on your device with Apple's Vision, and the scanned image isn't kept.</li>
+                    <li><strong>Photos</strong>: when you choose a car photo or a screenshot to scan, you pick it with Apple's photo picker, so JuiceBox only sees the photo you choose. Saving an image to your library uses add-only access, so JuiceBox can't see your other photos.</li>
+                </ul>
+                <h3>Notifications and Live Activities</h3>
+                <p>With your permission, JuiceBox reminds you when to charge, when a charge should be finished, when to log your mileage, and before renewals, warranties, tyre checks and monthly payments are due. These reminders, and the Live Activity for a pending charge, are scheduled on your device. You can turn each kind off in JuiceBox's Settings or in iOS Settings.</p>
+                <h3>Widgets and Apple Watch</h3>
+                <p>Widgets read your data from storage shared between JuiceBox's own parts on your device (an App Group). The Apple Watch app gets its data straight from your iPhone over Apple's Watch connection, and through your iCloud.</p>
+                <h3>Import and export</h3>
+                <p>Imported files (.jbx, CSV or JSON) are read on your device. Exported files and reports are made on your device and only go where you choose to share them.</p>
 
-                <h2>Apple Watch &amp; widgets</h2>
-                <p>JuiceBox syncs a summary of your charging data to the Apple Watch companion app and home screen widgets using shared App Groups (on-device storage only). No data is transmitted externally as part of this sync.</p>
+                <h2 id="location">5. Location and weather <span class="soon soon--next">1.3.2</span></h2>
+                <p>TempSense, coming in JuiceBox 1.3.2, allows for the weather in your range, efficiency and battery health. It's optional and off until you set it up.</p>
+                <ul>
+                    <li><strong>Your home</strong>: you type a town, postcode or address, and Apple Maps looks it up. Its coordinates and name are saved on your device and synced through your iCloud.</li>
+                    <li><strong>Weather</strong>: JuiceBox asks Apple's WeatherKit for the temperature at your home, and at a second place if you add one, using those coordinates. Apple provides weather data without linking requests to your Apple Account.</li>
+                    <li><strong>Your location</strong>: if you allow it, JuiceBox uses your location while you log a public charge, only to look up the temperature there. Only the temperature is saved with the charge, not where you were. JuiceBox never tracks your location in the background.</li>
+                </ul>
+                <p>You can remove your TempSense home at any time, and change location access in iOS Settings &gt; Privacy &amp; Security &gt; Location Services.</p>
 
-                <h2>iCloud sync (JuiceBox Pro)</h2>
-                <p>Pro subscribers can backup and sync their data across devices using iCloud. Your data is stored in your personal iCloud account. We cannot access this data, it is encrypted and owned by you under Apple's iCloud terms of service.</p>
+                <h2 id="analytics">6. Analytics and session recordings</h2>
+                <p>To find out which features are used and where people get stuck, JuiceBox sends anonymous usage data to <strong>PostHog</strong>, an analytics service, on its servers in the EU. Analytics are on by default. You can turn them off on the privacy page during setup, or at any time in JuiceBox's Settings &gt; Privacy.</p>
+                <h3>Usage events</h3>
+                <p>Events record what's done in the app, not who did it. For example, a session was logged, a calculator was used, a report was shared, a setting was changed, or the paywall was viewed. Some events include details that help explain them, such as:</p>
+                <ul>
+                    <li>whether you have Pro, how many vehicles and sessions you have, and which screen or tab you were on;</li>
+                    <li>for a logged charge: whether it was at home, its kWh, charging speed, and whether it was off-peak;</li>
+                    <li>which tariff features you use (off-peak hours, a smart tariff, solar or a home battery), and the format and destination of a report or export;</li>
+                    <li>your answers to the in-app feedback survey, if you take it.</li>
+                </ul>
+                <p>Each event also carries technical details about the app and device: app version, device model, iOS version, language and region settings, time zone, screen size, and whether you're on Wi-Fi or mobile data.</p>
+                <h3>Session recordings</h3>
+                <p>PostHog also records how the app is used, as captures of the screen, to show where the app is confusing or broken. <strong>Text you type and images, such as your car's photo, are hidden in recordings.</strong> Other text on the screen, such as a vehicle's name or a cost, can appear in a recording. Recordings also note how long the app's network requests took.</p>
+                <h3>What's not included</h3>
+                <p>Analytics never include your name, email, Apple Account, contacts, precise location or advertising identifier. Events and recordings are tied to a random ID made by the app, not to you, and PostHog doesn't build a profile of you. Like any internet service, PostHog receives your device's IP address when data is sent, which it may use to estimate a rough location, such as your country or city. Analytics are never used for advertising, and nothing is sent from development builds.</p>
+                <p>Read <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog's privacy policy</a>.</p>
 
-                <h2>Data import &amp; export</h2>
-                <p>JuiceBox allows you to export your data in the .jbx format (JSON) and import it again later. Exported files are created locally on your device and shared only if you choose to. We have no visibility into exported files.</p>
+                <h2 id="subscriptions">7. Subscriptions</h2>
+                <p>JuiceBox Pro is sold through Apple's App Store, which handles your payment. We never see your card or payment details, your name or your email.</p>
+                <p>JuiceBox uses <strong>RevenueCat</strong> to check your purchase and unlock Pro on your devices. RevenueCat receives a random ID made by the app, your App Store purchase details (the product, price, free trial, renewal and expiry dates, and your App Store country), and technical details such as the app version, device model and iOS version. It uses them to manage your subscription and let you restore it. Read <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's privacy policy</a>.</p>
 
-                <h2>Data retention &amp; deletion</h2>
-                <p>All your charging and vehicle data is stored on your device and in your iCloud account. You can delete individual sessions, vehicles, or all data at any time from within the app. Deleting the app removes all locally stored data but can be retrieved if you are a Pro user and permitted data to be synced to iCloud. To remove iCloud data, delete the app and then remove its data from Settings &gt; [Your Name] &gt; iCloud &gt; Manage Account Storage.</p>
+                <h2 id="feature-requests">8. Feature requests</h2>
+                <p>JuiceBox uses <strong>FeaturePulse</strong> to let you suggest features and vote on other people's ideas. To do this, FeaturePulse receives:</p>
+                <ul>
+                    <li>a random ID made by the app, and the anonymous RevenueCat ID, so your votes and requests stay yours;</li>
+                    <li>whether you're on the free plan or Pro, and the price of your plan, so popular requests can be weighed;</li>
+                    <li>when you open the app;</li>
+                    <li>the title and description of any request you submit, and the requests you vote for.</li>
+                </ul>
+                <p>The analytics switch doesn't cover FeaturePulse, which runs so the feature request board works. Please don't put personal details in a request, since other JuiceBox users can see requests. Read more at <a href="https://featurepul.se" target="_blank" rel="noopener">featurepul.se</a>.</p>
 
-                <h2>Contact</h2>
-                <p>If you have any questions about this policy or how your data is handled, get in touch at <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a>.</p>
+                <h2 id="reports">9. Shared reports <span class="soon soon--next">1.3.2</span></h2>
+                <p>Battery health and reimbursement reports are made on your device, and you choose who to send them to. From JuiceBox 1.3.2, each shared report carries a seal with a QR code, so whoever receives it can check that JuiceBox made it and that it hasn't been changed.</p>
+                <p>To make that check possible, sharing a report saves a small record in JuiceBox's <strong>public iCloud database</strong>: the report's reference, a fingerprint of its contents, the date, and a one-line summary. For example, "Battery health 96.4% · Polestar 2 · 73,691 mi", or a claim's total, period and number of vehicles. <strong>Anyone with the report's QR code can read this record.</strong> It never includes your name, your employer, registration numbers or the VIN, even if they're on the report itself. Records can't be changed after they're saved. If you'd like one removed, <a href="#contact">get in touch</a>.</p>
+
+                <h2 id="internet">10. Other internet connections</h2>
+                <ul>
+                    <li><strong>News and app settings</strong>: JuiceBox downloads its News section and some app settings from a file hosted on GitHub. GitHub sees your IP address, as with any download, but nothing about you or your data is sent.</li>
+                    <li><strong>Update check</strong>: JuiceBox asks the App Store for its latest version number, to let you know when an update is out.</li>
+                    <li><strong>Links</strong>: links to the App Store, Instagram, TikTok or websites open outside JuiceBox, under those services' own policies.</li>
+                </ul>
+
+                <h2 id="services">11. Services at a glance</h2>
+                <div class="policy-table-wrap">
+                    <table class="policy-table">
+                        <thead>
+                            <tr><th scope="col">Service</th><th scope="col">What it's for</th><th scope="col">What it gets</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Apple iCloud</th><td>Sync and backup, shared report seals</td><td>Your charging data and settings, in your private iCloud. Seal summaries, in the public database</td></tr>
+                            <tr><th scope="row">Apple Maps and WeatherKit</th><td>TempSense <span class="soon soon--next">1.3.2</span></td><td>The place you type, and the coordinates of your home or charge</td></tr>
+                            <tr><th scope="row">PostHog (EU)</th><td>Anonymous analytics and session recordings</td><td>Usage events, screen recordings with typed text and images hidden, device details, IP address</td></tr>
+                            <tr><th scope="row">RevenueCat</th><td>Subscriptions</td><td>Purchase details, a random ID, device details</td></tr>
+                            <tr><th scope="row">FeaturePulse</th><td>Feature requests</td><td>Random IDs, your plan, app opens, your requests and votes</td></tr>
+                            <tr><th scope="row">GitHub</th><td>News and app settings</td><td>Your IP address, as with any download</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="legal">12. Legal basis and where data goes</h2>
+                <p>Under UK and EU data protection law, we rely on:</p>
+                <ul>
+                    <li><strong>Our legitimate interest</strong> in improving JuiceBox and keeping it working, for analytics, session recordings, feature requests and report seals. You can turn analytics off at any time.</li>
+                    <li><strong>Providing the service you've asked for</strong>, for subscriptions and for features you choose to use, such as TempSense and sharing reports.</li>
+                </ul>
+                <p>PostHog stores data in the EU. Apple, RevenueCat, FeaturePulse and GitHub may process data in other countries, including the United States, under their own privacy policies and the safeguards they use for data sent abroad.</p>
+
+                <h2 id="deletion">13. Keeping and deleting data</h2>
+                <ul>
+                    <li><strong>On your device</strong>: delete any session, expense, vehicle or report from within JuiceBox. Deleting the app removes everything stored on that device.</li>
+                    <li><strong>In iCloud</strong>: your data stays in your iCloud until you delete it, so it comes back if you reinstall JuiceBox. To remove it, go to Settings &gt; [your name] &gt; iCloud &gt; Manage Account Storage, choose JuiceBox and delete its data.</li>
+                    <li><strong>Analytics</strong>: turning analytics off stops anything new being sent. Data already collected is kept by PostHog for a limited time and then deleted automatically.</li>
+                    <li><strong>Subscriptions</strong>: RevenueCat keeps purchase records for as long as needed to manage your subscription and meet legal and tax requirements.</li>
+                </ul>
+
+                <h2 id="rights">14. Your rights</h2>
+                <p>You have the right to ask for a copy of personal data we hold about you, to have it corrected or deleted, and to object to how it's used.</p>
+                <p>We hold very little, and nothing that names you. Analytics, subscription and feature request data is tied to random IDs instead, so we can only find yours if you tell us those IDs. We don't collect extra details about you just to work out which data is yours.</p>
+                <ul>
+                    <li><strong>Your private IDs</strong> <span class="soon soon--next">1.3.2</span>: in JuiceBox, go to Settings &gt; Privacy &gt; Your Private IDs. You'll see the IDs PostHog, RevenueCat and FeaturePulse know your device by. Tap Email a Data Request to send them to us, and we'll send you a copy of the data linked to them, or delete it.</li>
+                    <li><strong>Shared reports</strong>: send us the report's reference, such as BH-7F3A-91C2, and we can remove its seal.</li>
+                    <li><strong>Feature requests</strong>: tell us what your request said, and we can find it.</li>
+                    <li><strong>Analytics</strong>: you can stop them at any time with the switch in Settings &gt; Privacy.</li>
+                    <li><strong>Your charging data</strong>: it's in your hands, on your device and in your own iCloud. You can view, export or delete it in JuiceBox at any time.</li>
+                </ul>
+                <p>If you're unhappy with how your data is handled, you can complain to the UK's <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner's Office</a>.</p>
+
+                <h2 id="changes">15. Children and changes</h2>
+                <p>JuiceBox is made for people who drive electric vehicles and isn't aimed at children.</p>
+                <p>When JuiceBox starts handling data differently, this policy is updated first and the date at the top changes. Sections marked <span class="soon soon--next">1.3.2</span> describe features arriving in JuiceBox 1.3.2.</p>
+
+                <h2 id="contact">16. Contact</h2>
+                <p>If you have any questions about this policy or how your data is handled, email <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a>.</p>
 
             </div>
         </div>
@@ -146,6 +272,6 @@
     </footer>
 
     <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
-    <script src="scripts/app.js?v=20261119"></script>
+    <script src="scripts/app.js?v=20261127"></script>
 </body>
 </html>
