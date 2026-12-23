@@ -37,7 +37,7 @@
       themeToggle.title = dark ? 'Switch to light' : 'Switch to dark';
       // Keep the address bar in step with the canvas.
       document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
-        m.setAttribute('content', dark ? '#1A2E23' : '#F2F0EB');
+        m.setAttribute('content', getComputedStyle(document.body).backgroundColor);
         m.removeAttribute('media');
       });
     }

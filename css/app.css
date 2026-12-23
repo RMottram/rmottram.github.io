@@ -2230,6 +2230,437 @@ a:hover { text-decoration: underline; }
 /* Footer sits on the night background */
 .theme-wisppad .app-footer { border-top: 1px solid var(--border); }
 
+/* ---------------- MOTIF: STICKER SCRAPBOOK UI ----------------
+   The app's own look, from MotifTheme.swift: outlined cards with a hard
+   little shadow, polaroids, washi tape, pastel labels and handwriting for
+   hints only. Brand colours are the app's: each niche's main colour, and
+   the deep version its "moments" (hero, pricing) take in dark.
+   light-dark() follows color-scheme, so one set of tokens does both modes;
+   the toggle just pins the scheme. */
+.theme-motif {
+    color-scheme: light dark;
+
+    --mo-ink:   #111111;
+    --mo-lime:  #C6F432;
+    --mo-pink:  #F9A8D4;
+    --mo-sky:   #7DD3FC;
+    --mo-foil:  #FFD6F5, #C8F7FF, #E9FFC4, #FFE3B8, #D9C8FF;
+
+    --brand:      #FF5A1F;
+    --brand-deep: #702D15;
+
+    --bg:        light-dark(#FBF6EC, #292623);   /* paper, cocoa charcoal */
+    --bg-2:      light-dark(#FFFFFF, #37332F);   /* cards */
+    --bg-3:      light-dark(#F4ECDD, #211E1C);
+    --text:      light-dark(#111111, #F5EFE4);
+    --text-dim:  light-dark(#5B5247, #C8BEB0);
+    --heading:   var(--text);
+    --border:    light-dark(#E6DDCC, #544E47);   /* hairlines */
+    --hard:      light-dark(#111111, var(--brand));  /* the hard shadow */
+    --moment:    light-dark(var(--brand), var(--brand-deep));
+    --primary:   light-dark(#111111, var(--brand));
+    --on-primary: light-dark(#FFFFFF, #111111);
+
+    --accent:     var(--brand);
+    --accent-2:   var(--brand);
+    --accent-ink: var(--text);
+
+    --font: 'Inter', system-ui, sans-serif;
+    --display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+    --hand: 'Caveat', cursive;
+
+    --radius:    18px;
+    --radius-sm: 12px;
+    --nav-h:     76px;
+}
+:root[data-theme="light"] .theme-motif { color-scheme: light; }
+:root[data-theme="dark"]  .theme-motif { color-scheme: dark; }
+
+/* Picking a niche recolours the page, as it does the app */
+.theme-motif[data-niche="tech"]      { --brand: #2EE6C5; --brand-deep: #17493F; }
+.theme-motif[data-niche="beauty"]    { --brand: #C96B78; --brand-deep: #60373C; }
+.theme-motif[data-niche="motor"]     { --brand: #E8432E; --brand-deep: #74281E; }
+.theme-motif[data-niche="food"]      { --brand: #D2602A; --brand-deep: #69351C; }
+.theme-motif[data-niche="adventure"] { --brand: #E39B2D; --brand-deep: #573E18; }
+.theme-motif[data-niche="fitness"]   { --brand: #C6F432; --brand-deep: #3D4815; }
+.theme-motif[data-niche="gaming"]    { --brand: #A259FF; --brand-deep: #53327B; }
+
+.theme-motif a:not([class]) { color: var(--text); text-decoration: underline; text-underline-offset: .18em; }
+
+/* Titles: Bricolage at its heaviest, squeezed, never all caps */
+.theme-motif h1,
+.theme-motif h2,
+.theme-motif .mo-lockup,
+.theme-motif .price {
+    font-family: var(--display);
+    font-weight: 800;
+    font-stretch: 78%;
+    letter-spacing: -.01em;
+    line-height: 1.02;
+    text-wrap: balance;
+}
+.theme-motif h3 { font-family: var(--display); font-weight: 800; }
+
+/* ---- Parts ---- */
+/* Handwriting is for hints, never for values or buttons */
+.mo-hand {
+    display: inline-block;
+    font-family: var(--hand);
+    font-weight: 700;
+    font-size: 1.7rem;
+    line-height: 1.15;
+    color: var(--text-dim);
+    transform: rotate(-2deg);
+}
+.section-head p.mo-hand { font-size: 1.7rem; font-weight: 700; }
+/* A pastel sticker label */
+.mo-label {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 2px solid var(--mo-ink);
+    border-radius: 999px;
+    background: var(--mo-lime);
+    color: var(--mo-ink);
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: .95rem;
+    white-space: nowrap;
+}
+/* Washi tape: 12px stripes, 90% opaque */
+.mo-tape {
+    --tape: var(--mo-lime);
+    position: absolute;
+    top: -14px;
+    left: 24px;
+    z-index: 2;
+    width: 96px;
+    height: 24px;
+    opacity: .9;
+    transform: rotate(-5deg);
+    pointer-events: none;
+    background: repeating-linear-gradient(90deg, rgba(255,255,255,.35) 0 6px, transparent 6px 12px) var(--tape);
+}
+.mo-tape--pink { --tape: var(--mo-pink); }
+.mo-tape--sky  { --tape: var(--mo-sky); }
+/* "Pro" sits on a pill of foil wherever the app says it */
+.mo-pro {
+    display: inline-block;
+    padding: 1px 7px;
+    border-radius: 7px;
+    background: linear-gradient(110deg, #E8B4EE, #A5F8FA 12%, #F6FFA0 26%, #F7DCA0 36%, #D2B0F2 45%, #E8B4EE 50%,
+        #A5F8FA 62%, #F6FFA0 76%, #F7DCA0 86%, #D2B0F2 95%, #E8B4EE) 0 0 / 200% 100%;
+    box-shadow: inset 0 0 0 1px rgba(17,17,17,.28);
+    color: var(--mo-ink);
+    font-family: var(--font);
+    font-size: .82em;
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 0;
+    vertical-align: .06em;
+    animation: mo-shimmer 4s ease-in-out infinite;
+}
+@keyframes mo-shimmer { 0%, 60% { background-position: 0 0; } 100% { background-position: -100% 0; } }
+.mo-polaroid {
+    position: relative;
+    margin: 0;
+    padding: 10px 10px 0;
+    border: 2px solid var(--mo-ink);
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 4px 4px 0 var(--mo-ink);
+}
+.mo-polaroid img { display: block; width: 100%; height: auto; }
+.mo-polaroid figcaption {
+    padding: 6px 4px 8px;
+    font-family: var(--hand);
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.1;
+    color: var(--mo-ink);
+}
+
+/* ---- Nav: the app's floating dock, with the page behind it ---- */
+.theme-motif .app-nav {
+    height: var(--nav-h);
+    padding: 12px 20px;
+    background: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    pointer-events: none;
+}
+.theme-motif .app-nav > * { pointer-events: auto; }
+.theme-motif .app-nav .brand {
+    padding: 9px 16px;
+    border: 2.5px solid var(--text);
+    border-radius: 999px;
+    background: var(--bg-2);
+    color: var(--text);
+}
+.theme-motif .app-nav .nav-links {
+    gap: 2px;
+    padding: 6px 8px;
+    border: 2px solid light-dark(#111111, var(--brand));
+    border-radius: 24px;
+    background: light-dark(#111111, #37332F);
+}
+.theme-motif .app-nav .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 13px;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: .95rem;
+    color: rgba(255,255,255,.66);
+    text-decoration: none;
+}
+.theme-motif .app-nav .nav-links a i { font-size: .9em; }
+.theme-motif .app-nav .nav-links a:hover,
+.theme-motif .app-nav .nav-links a.is-active { color: #fff; }
+.theme-motif .app-nav .theme-toggle { margin-left: 4px; border: none; color: rgba(255,255,255,.8); }
+.theme-motif .app-nav .theme-toggle:hover { color: #fff; background: rgba(255,255,255,.14); }
+.theme-motif :focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+.theme-motif .app-nav .nav-links :focus-visible { outline-color: #fff; outline-offset: -2px; border-radius: 14px; }
+@media (max-width: 900px) {
+    .theme-motif .app-nav .nav-links a { padding: 9px 11px; font-size: 1.05rem; }
+    .theme-motif .app-nav .nav-links a span {
+        position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+    }
+}
+
+/* ---- Moments: hero and pricing fill with the brand colour ---- */
+.theme-motif .hero,
+.theme-motif .mo-moment {
+    --text-dim: var(--text);
+    background: var(--moment);
+    transition: background-color .35s;
+}
+.theme-motif .hero { margin-top: calc(var(--nav-h) * -1); padding: calc(var(--nav-h) + 48px) 0 88px; }
+.theme-motif .hero--flush { padding: calc(var(--nav-h) + 56px) 24px 56px; }
+.mo-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: center;
+    text-align: left;
+}
+.mo-lockup { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; font-size: 2.6rem; color: var(--heading); }
+.theme-motif .mo-lockup .app-icon { width: 84px; height: 84px; margin: 0; border-radius: 0; box-shadow: none; }
+.theme-motif .hero .mo-hero h1 { font-size: clamp(3.2rem, 7.4vw, 6.4rem); line-height: .94; margin-bottom: 14px; }
+.theme-motif .hero .mo-hand { margin: 0 0 20px; font-size: 2rem; }
+.theme-motif .hero .tagline { font-size: 1.15rem; font-weight: 500; line-height: 1.55; }
+.mo-hero .tagline { max-width: 32em; margin: 0 0 28px; }
+.mo-hero .cta-row { justify-content: flex-start; }
+
+/* The demo: a polaroid, and the dock's foil disc that brands it */
+.mo-demo { position: relative; width: min(100%, 400px); margin: 20px auto 40px; }
+.mo-demo .mo-polaroid { padding: 14px 14px 48px; border-width: 3px; box-shadow: 8px 8px 0 var(--mo-ink); transform: rotate(3deg); }
+.mo-demo .mo-tape { top: -16px; left: 50%; width: 130px; height: 30px; margin-left: -65px; transform: rotate(-4deg); }
+.mo-shot { position: relative; overflow: hidden; }
+.mo-after { position: absolute; inset: 0; opacity: 0; }
+.is-branded .mo-after { opacity: 1; animation: mo-land .53s; }
+.mo-demo .mo-label { position: absolute; right: -14px; bottom: 26px; background: var(--mo-pink); opacity: 0; transform: rotate(-8deg); }
+.is-branded .mo-label { opacity: 1; animation: mo-land-label .53s; }
+/* The app's landing: a quick lift, then it settles */
+@keyframes mo-land { from { opacity: 0; transform: scale(1); } 15% { opacity: 1; transform: scale(1.14); } 50% { transform: scale(.97); } 75% { transform: scale(1.015); } to { transform: none; } }
+@keyframes mo-land-label { from { scale: 1; } 15% { scale: 1.25; } 50% { scale: .94; } 75% { scale: 1.03; } to { scale: 1; } }
+.mo-disc {
+    position: absolute;
+    left: -34px;
+    bottom: -34px;
+    z-index: 3;
+    display: grid;
+    place-items: center;
+    width: 128px;
+    height: 128px;
+    padding: 0;
+    border: 8px solid var(--mo-ink);
+    border-radius: 50%;
+    background: conic-gradient(from 210deg at 60% 40%, var(--mo-foil), #FFD6F5);
+    color: var(--mo-ink);
+    font: 700 2.5rem/1 var(--hand);
+    cursor: pointer;
+    transform: rotate(-6deg);
+    transition: transform .18s;
+}
+.mo-disc:hover { transform: rotate(-6deg) scale(1.05); }
+.mo-disc:active { transform: rotate(-6deg) scale(.94); }
+.theme-motif .mo-tap { position: absolute; left: 104px; bottom: -66px; margin: 0; font-size: 1.7rem; }
+
+/* ---- Buttons ---- */
+.theme-motif .btn-ghost {
+    padding: 15px 26px;
+    border: 2.5px solid var(--primary);
+    border-radius: 16px;
+    background: var(--primary);
+    color: var(--on-primary);
+}
+.theme-motif .btn-ghost:hover { border-color: var(--primary); color: var(--on-primary); }
+
+/* ---- Section heads, as on the App Store pictures: title, then a hint ---- */
+.theme-motif .section { padding: 88px 0; }
+.theme-motif .section-head { max-width: 760px; }
+.theme-motif .section-head h2 { font-size: clamp(2.5rem, 5.6vw, 4.2rem); margin-bottom: 10px; }
+.theme-motif .section-head p:not(.mo-hand) { margin-top: 14px; font-weight: 400; }
+
+/* ---- Cards ---- */
+.theme-motif .feature-card,
+.theme-motif .pricing-card,
+.theme-motif .faq {
+    position: relative;
+    border: 2.5px solid var(--text);
+    border-radius: var(--radius);
+    background: var(--bg-2);
+    box-shadow: 4px 4px 0 var(--hard);
+}
+.theme-motif .feature-card { padding: 24px 22px; }
+.theme-motif .feature-card:hover { transform: none; border-color: var(--text); }
+.theme-motif .feature-card h3 { font-size: 1.35rem; line-height: 1.15; }
+.theme-motif .feature-card p { font-weight: 400; }
+.theme-motif .feature-card .icon {
+    width: 46px;
+    height: 46px;
+    border: 2px solid var(--mo-ink);
+    border-radius: 12px;
+    background: var(--mo-lime);
+    color: var(--mo-ink);
+    font-size: 1.15rem;
+}
+.theme-motif .feature-card:nth-child(3n + 2) .icon { background: var(--mo-pink); }
+.theme-motif .feature-card:nth-child(3n) .icon { background: var(--mo-sky); }
+.mo-step {
+    display: block;
+    margin-bottom: 10px;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+}
+.theme-motif .gallery-btn { border: 2.5px solid var(--text); box-shadow: 2px 2px 0 var(--hard); color: var(--text); }
+.theme-motif .gallery-btn:hover { border-color: var(--text); color: var(--text); }
+
+/* ---- Niches: chips, and each one's own looks ---- */
+.mo-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 36px; }
+.mo-chip {
+    padding: 9px 18px;
+    border: 2.5px solid var(--text);
+    border-radius: 999px;
+    background: light-dark(#FFFFFF, #292623);
+    color: var(--text);
+    font: 700 1rem/1.3 var(--font);
+    cursor: pointer;
+}
+.mo-chip[aria-pressed="true"] { border-color: var(--mo-ink); background: var(--brand); color: var(--mo-ink); box-shadow: 3px 3px 0 var(--mo-ink); }
+.mo-looks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+.mo-looks .mo-polaroid:nth-child(odd) { transform: rotate(-2deg); }
+.mo-looks .mo-polaroid:nth-child(even) { transform: rotate(1.6deg); }
+.mo-kit-info { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 22px; margin: 40px 0 0; padding: 0; list-style: none; color: var(--text-dim); font-size: .92rem; }
+.mo-kit-info li { display: inline-flex; align-items: center; gap: 8px; }
+.mo-swatch { width: 26px; height: 26px; border: 1.5px solid var(--text); border-radius: 6px; background: var(--c); }
+
+/* ---- Sticker finishes ---- */
+.mo-finishes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.mo-finishes li {
+    padding: 10px 10px 14px;
+    border: 2.5px solid var(--text);
+    border-radius: var(--radius);
+    background: color-mix(in srgb, var(--brand) 28%, var(--bg-2)); /* so the stickers' white edge shows */
+    box-shadow: 3px 3px 0 var(--hard);
+    font-weight: 700;
+    font-size: .95rem;
+    text-align: center;
+}
+.mo-sticker { position: relative; display: block; width: 100%; max-width: 140px; aspect-ratio: 1; margin: 0 auto 6px; }
+/* A moving finish is three angles side by side, faded one into the next */
+.mo-sticker,
+.mo-sticker::before,
+.mo-sticker::after { background: var(--s) 0 0 / auto 100% no-repeat; }
+.mo-sticker--moves::before,
+.mo-sticker--moves::after { content: ""; position: absolute; inset: 0; opacity: 0; animation: mo-tilt-mid 2.2s ease-in-out infinite alternate; }
+.mo-sticker--moves::before { background-position: 50% 0; }
+.mo-sticker--moves::after { background-position: 100% 0; animation-name: mo-tilt-far; }
+@keyframes mo-tilt-mid { 50%, to { opacity: 1; } }
+@keyframes mo-tilt-far { 50% { opacity: 0; } to { opacity: 1; } }
+
+/* ---- Screens ---- */
+.theme-motif .gallery-track { padding: 4px 6px 24px; }
+.theme-motif .gallery-item { flex-basis: clamp(220px, 26%, 290px); }
+.theme-motif .gallery-item img,
+.mo-ipad img { border: 2.5px solid var(--mo-ink); border-radius: 22px; }
+.theme-motif .gallery-caption b { font-family: var(--display); font-weight: 800; font-size: 1.15rem; }
+.mo-ipad { margin: 56px 0 0; }
+.mo-ipad img { display: block; width: 100%; height: auto; }
+
+/* ---- Pricing: the paywall's two plans, the picked one filled with ink ---- */
+.theme-motif #pricing .split { align-items: stretch; }
+.theme-motif .pricing-card { padding: 34px 30px; text-align: left; color: var(--text); --text-dim: light-dark(#5B5247, #C8BEB0); }
+.theme-motif .pricing-card h3 { margin: 0 0 10px; font-size: 1.5rem; color: inherit; }
+.theme-motif .pricing-card .price { margin: 0 0 8px; font-size: 3.4rem; color: inherit; }
+.theme-motif .pricing-card .price span { font-family: var(--font); font-size: 1.1rem; font-stretch: 100%; letter-spacing: 0; color: inherit; }
+.theme-motif .pricing-card .price-note { font-size: 1rem; }
+.theme-motif .pricing-card .price-alt { margin: 0; font-size: 1rem; color: inherit; }
+.theme-motif .pricing-card ul { margin-top: 20px; }
+.theme-motif .pricing-card li { border-top: 1px solid var(--border); color: inherit; }
+.theme-motif .pricing-card li::before { color: inherit; }
+.theme-motif .pricing-card--pro {
+    background: var(--text);
+    color: var(--bg);
+    --text-dim: light-dark(#C8BEB0, #5B5247);
+    --border: light-dark(#3D3A36, #DDD2C0);
+}
+.theme-motif .pricing-card--pro .mo-label { position: absolute; top: -16px; right: 20px; transform: rotate(5deg); background: linear-gradient(100deg, var(--mo-foil)); }
+
+/* ---- FAQ: one card of divided rows, like the app's settings ---- */
+.theme-motif .faq { padding: 4px 22px; }
+.theme-motif .faq-item { margin: 0; border: none; border-radius: 0; background: none; }
+.theme-motif .faq-item + .faq-item { border-top: 1px solid var(--border); }
+.theme-motif .faq-q { padding: 20px 0; font-size: 1.05rem; }
+.theme-motif .faq-q .chev { color: var(--text); }
+.theme-motif .faq-a { font-weight: 400; }
+.theme-motif .faq-a > div { padding: 0 0 20px; }
+
+/* ---- Privacy policy ---- */
+.theme-motif .prose { font-weight: 400; }
+.theme-motif .policy .policy-glance li { border: 2.5px solid var(--text); box-shadow: 3px 3px 0 var(--hard); }
+.theme-motif .policy .policy-glance i { border: 2px solid var(--mo-ink); border-radius: 12px; background: var(--mo-lime); color: var(--mo-ink); }
+.theme-motif .policy .policy-glance li:nth-child(2) i { background: var(--mo-pink); }
+.theme-motif .policy .policy-glance li:nth-child(3) i { background: var(--mo-sky); }
+.theme-motif .policy-toc { border: 2.5px solid var(--text); background: var(--bg-2); }
+
+/* ---- Its card on the apps page ---- */
+.app-card.theme-motif { border: 2.5px solid var(--text); box-shadow: 4px 4px 0 var(--hard); }
+.app-card.theme-motif:hover { border-color: var(--text); }
+.app-card.theme-motif img { border-radius: 0; box-shadow: none; }
+.app-card.theme-motif .app-cat,
+.app-card.theme-motif .go { color: var(--text); }
+.app-card.theme-motif p { font-weight: 400; }
+
+@media (max-width: 900px) {
+    .mo-hero { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    .mo-demo { width: min(78%, 340px); }
+    .mo-looks { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 18px; }
+    .mo-finishes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+    .theme-motif .app-nav { padding: 12px 10px; }
+    .theme-motif .app-nav .nav-links { gap: 0; padding: 6px 4px; }
+    .theme-motif .app-nav .nav-links a { padding: 9px 2.2vw; }
+    .theme-motif .app-nav .theme-toggle { margin-left: 0; }
+    .theme-motif .section { padding: 64px 0; }
+    .mo-lockup { font-size: 2.1rem; }
+    .theme-motif .mo-lockup .app-icon { width: 66px; height: 66px; }
+    .mo-disc { left: -26px; width: 112px; height: 112px; font-size: 2.2rem; }
+    .theme-motif .mo-tap { left: 98px; }
+    .mo-polaroid figcaption { font-size: 1.2rem; }
+    .mo-finishes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .theme-motif .gallery-item { flex-basis: 72%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .mo-pro, .is-branded .mo-after, .is-branded .mo-label,
+    .mo-sticker--moves::before, .mo-sticker--moves::after { animation: none; }
+}
+
 /* ---------------- APPS DIRECTORY (apps.html) ---------------- */
 .apps-grid {
     display: grid;

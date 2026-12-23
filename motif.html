@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/assets/motif/motif-icon.png">
+    <title>Motif | Your Brand on a Post in One Tap</title>
+    <meta name="description" content="Set up your brand once, then put your logo, colours, frame, handle and signature on any photo or video in one tap. For iPhone and iPad, coming soon.">
+
+    <link rel="canonical" href="https://rmottram.github.io/motif">
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rmottram.github.io/motif">
+    <meta property="og:title" content="Motif | Your Brand on a Post in One Tap">
+    <meta property="og:description" content="Set up your brand once, then put your logo, colours, frame, handle and signature on any photo or video in one tap. For iPhone and iPad, coming soon.">
+    <meta property="og:image" content="https://rmottram.github.io/assets/og/motif-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Motif: your brand on a post in one tap">
+    <meta property="og:site_name" content="Ryan Mottram">
+    <meta property="og:locale" content="en_GB">
+
+    <!-- Twitter / X card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Motif | Your Brand on a Post in One Tap">
+    <meta name="twitter:description" content="Set up your brand once, then put your logo, colours, frame, handle and signature on any photo or video in one tap. For iPhone and iPad, coming soon.">
+    <meta name="twitter:image" content="https://rmottram.github.io/assets/og/motif-og.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- The app's own three: Bricolage for titles, Inter for the rest, Caveat for hints -->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700..800&family=Caveat:wght@700&family=Inter:wght@400..800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/cd101d4302.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
+    <link rel="stylesheet" href="css/app.css?v=20261222">
+
+    <!-- Browser chrome follows the page -->
+    <meta name="theme-color" content="#FBF6EC" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#292623" media="(prefers-color-scheme: dark)">
+
+    <!-- Apply a saved choice before first paint, so the page never flashes
+         the wrong theme. One choice covers every app page with the toggle. -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('jb-theme');
+                if (saved === 'dark' || saved === 'light') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) { /* private mode: fall back to the system setting */ }
+        })();
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Motif",
+  "operatingSystem": "iOS 26.0 or later",
+  "applicationCategory": "DesignApplication",
+  "description": "Puts a creator's own logo, colours, frame, handle and signature on their photos and videos in one tap.",
+  "url": "https://rmottram.github.io/motif",
+  "image": "https://rmottram.github.io/assets/og/motif-og.jpg",
+  "screenshot": [
+    "https://rmottram.github.io/assets/motif/one-tap.webp",
+    "https://rmottram.github.io/assets/motif/whole-shoot.webp",
+    "https://rmottram.github.io/assets/motif/niches.webp",
+    "https://rmottram.github.io/assets/motif/shapes.webp",
+    "https://rmottram.github.io/assets/motif/stickers.webp",
+    "https://rmottram.github.io/assets/motif/preview.webp",
+    "https://rmottram.github.io/assets/motif/brand.webp"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Mottram",
+    "url": "https://rmottram.github.io/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Ryan Mottram"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Motif",
+      "price": "0",
+      "priceCurrency": "GBP"
+    },
+    {
+      "@type": "Offer",
+      "name": "Motif Pro (monthly)",
+      "price": "6.99",
+      "priceCurrency": "GBP"
+    },
+    {
+      "@type": "Offer",
+      "name": "Motif Pro (annual)",
+      "price": "34.99",
+      "priceCurrency": "GBP"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which devices does Motif support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Motif runs on iPhone and iPad with iOS 26 or later, with a layout of its own for the bigger screen. Captions written for you need a device with Apple Intelligence."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is it coming out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Soon. There's no date yet, but this page will have the download link as soon as Motif is on the App Store."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it another template editor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Edit your photos and videos wherever you like. Motif is the last step: it puts your logo, colours, frame, handle and signature on them, so everything you post looks like yours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Motif add its own watermark?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never, on the free version or on Pro. The only name on your posts is your own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my photos private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Your photos and videos are branded on your device, and nothing is uploaded to us. There's no account and there are no adverts. Your brand syncs to your other devices through your own private iCloud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to my stickers and looks if I cancel Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You keep what you've made. Stickers you saved keep their finish, saved looks and recipes still work, and extra brand profiles and a second niche stay. You'd need Pro again to share videos or more than one post at a time, or to save new ones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email ryanmottram.dev@gmail.com and I'll get back to you."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+
+<body class="app-page theme-motif">
+
+    <!-- NAV: the app's dock -->
+    <nav class="app-nav">
+        <a class="brand" href="index.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Ryan Mottram</span>
+        </a>
+        <div class="nav-links">
+            <a href="#how-it-works"><i class="fas fa-hand-pointer" aria-hidden="true"></i><span>One tap</span></a>
+            <a href="#looks"><i class="fas fa-palette" aria-hidden="true"></i><span>Looks</span></a>
+            <a href="#features"><i class="fas fa-th-large" aria-hidden="true"></i><span>Features</span></a>
+            <a href="#stickers"><i class="fas fa-sticky-note" aria-hidden="true"></i><span>Stickers</span></a>
+            <a href="#screens"><i class="fas fa-mobile-alt" aria-hidden="true"></i><span>Screens</span></a>
+            <a href="#pricing"><i class="fas fa-tag" aria-hidden="true"></i><span>Pricing</span></a>
+            <a href="#faq"><i class="fas fa-question-circle" aria-hidden="true"></i><span>FAQ</span></a>
+            <button class="theme-toggle" type="button" data-theme-toggle
+                    aria-label="Switch between light and dark">
+                <i class="fas fa-moon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO. When Motif is on the App Store, swap each "Coming soon" label for
+         the store badge used on juicebox.html, and add installUrl to the JSON-LD. -->
+    <header class="hero">
+        <div class="app-wrap mo-hero">
+            <div>
+                <div class="mo-lockup">
+                    <img class="app-icon" src="assets/motif/motif-icon.webp" alt="" width="512" height="512" fetchpriority="high" decoding="async">
+                    Motif
+                </div>
+                <h1>Your brand on a post in one tap</h1>
+                <p class="mo-hand">name, colours, frame, done ✓</p>
+                <p class="tagline">
+                    Set up your logo, colours, frame, handle and signature once.
+                    Motif puts them on the photos and videos you've already made, so every post looks like yours.
+                </p>
+                <div class="cta-row">
+                    <a class="btn-ghost" href="#how-it-works">See how it works</a>
+                    <span class="mo-label"><i class="fab fa-apple" aria-hidden="true"></i> Coming soon to the App Store</span>
+                </div>
+            </div>
+            <!-- Real output: the same photo before and after, run by scripts/motif-demo.js -->
+            <div class="mo-demo">
+                <div class="mo-polaroid">
+                    <span class="mo-tape"></span>
+                    <div class="mo-shot" role="img" aria-label="A photo of a drone. With Motif's brand on it, it gets a dark frame, a teal line, the name Motif and a sticker of Percy the cat.">
+                        <img src="assets/motif/post-plain.webp" alt="" width="590" height="738" fetchpriority="high" decoding="async">
+                        <img class="mo-after" src="assets/motif/post-branded.webp" alt="" width="720" height="900" fetchpriority="high" decoding="async">
+                    </div>
+                    <span class="mo-label" aria-hidden="true">Looks great!</span>
+                </div>
+                <button class="mo-disc" type="button" aria-pressed="false">brand!</button>
+                <p class="mo-hand mo-tap" aria-hidden="true">← tap it</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how-it-works">
+        <div class="app-wrap">
+            <div class="section-head" data-aos="fade-up">
+                <h2>Set it up once, then just tap</h2>
+                <p class="mo-hand">it isn't another template editor</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <span class="mo-tape"></span>
+                    <span class="mo-step">Step 1 of 3</span>
+                    <h3>Make it yours</h3>
+                    <p>Add your logo and Motif picks colours from it. Choose what you post, and it comes with fonts, looks and stickers to match.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="mo-tape mo-tape--pink"></span>
+                    <span class="mo-step">Step 2 of 3</span>
+                    <h3>Pick your photos</h3>
+                    <p>Edit wherever you like first. Your new photos can wait for you in Motif, or send them over from another app.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="mo-tape mo-tape--sky"></span>
+                    <span class="mo-step">Step 3 of 3</span>
+                    <h3>Tap brand!</h3>
+                    <p>They open with your brand already on. Check them, then save to Photos or send them on from the share sheet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOOKS: each niche's starting kit, drawn by the app itself -->
+    <section class="section" id="looks">
+        <div class="app-wrap">
+            <div class="section-head" data-aos="fade-up">
+                <h2>A look for what you post</h2>
+                <p class="mo-hand">pick one, the page changes to match</p>
+                <p>The app takes on your colour too. These are Motif's own ready-made looks, on the same picture each time.</p>
+            </div>
+            <div class="mo-chips" role="group" aria-label="Niche">
+                <button type="button" class="mo-chip" data-niche="tech" aria-pressed="false">Tech</button>
+                <button type="button" class="mo-chip" data-niche="beauty" aria-pressed="false">Beauty</button>
+                <button type="button" class="mo-chip" data-niche="motor" aria-pressed="false">Motor</button>
+                <button type="button" class="mo-chip" data-niche="food" aria-pressed="true">Food</button>
+                <button type="button" class="mo-chip" data-niche="adventure" aria-pressed="false">Adventure</button>
+                <button type="button" class="mo-chip" data-niche="fitness" aria-pressed="false">Fitness</button>
+                <button type="button" class="mo-chip" data-niche="gaming" aria-pressed="false">Gaming</button>
+            </div>
+            <div class="mo-kit" data-kit="tech" hidden>
+                <div class="mo-looks">
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/tech-accentLine.webp" alt="Tech post in the Accent line look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Accent line</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/tech-cornerBrackets.webp" alt="Tech post in the Corner brackets look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Corner brackets</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/tech-specGrid.webp" alt="Tech post in the Spec grid look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Spec grid</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/tech-matteFrame.webp" alt="Tech post in the Matte frame look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Matte frame</figcaption>
+                    </figure>
+                </div>
+                <ul class="mo-kit-info" aria-label="Tech colours and fonts">
+                    <li><span class="mo-swatch" style="--c:#0B0D10"></span>Ink</li>
+                    <li><span class="mo-swatch" style="--c:#2EE6C5"></span>Teal</li>
+                    <li><span class="mo-swatch" style="--c:#F4F5F7"></span>Paper</li>
+                    <li><span class="mo-swatch" style="--c:#FFC53D"></span>Signal</li>
+                    <li><span class="mo-swatch" style="--c:#56606B"></span>Steel</li>
+                    <li><i class="fas fa-font" aria-hidden="true"></i>Space Grotesk + Inter</li>
+                </ul>
+            </div>
+            <div class="mo-kit" data-kit="beauty" hidden>
+                <div class="mo-looks">
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/beauty-thinBlushFrame.webp" alt="Beauty post in the Fine line look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Fine line</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/beauty-coverCard.webp" alt="Beauty post in the Cover look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Cover</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/beauty-vanityArch.webp" alt="Beauty post in the Vanity arch look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Vanity arch</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/beauty-beforeAfter.webp" alt="Beauty post in the Before / after look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Before / after</figcaption>
+                    </figure>
+                </div>
+                <ul class="mo-kit-info" aria-label="Beauty colours and fonts">
+                    <li><span class="mo-swatch" style="--c:#F8EFEA"></span>Cream</li>
+                    <li><span class="mo-swatch" style="--c:#C96B78"></span>Rose</li>
+                    <li><span class="mo-swatch" style="--c:#D9A48F"></span>Nude</li>
+                    <li><span class="mo-swatch" style="--c:#9C2F4E"></span>Berry</li>
+                    <li><span class="mo-swatch" style="--c:#3B2326"></span>Cocoa</li>
+                    <li><i class="fas fa-font" aria-hidden="true"></i>Playfair Display + Inter</li>
+                </ul>
+            </div>
+            <div class="mo-kit" data-kit="motor" hidden>
+                <div class="mo-looks">
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/motor-scoreboard.webp" alt="Motor post in the Scoreboard look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Scoreboard</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/motor-slashes.webp" alt="Motor post in the Diagonal slashes look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Diagonal slashes</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/motor-plateBadge.webp" alt="Motor post in the Plate badge look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Plate badge</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/motor-specCard.webp" alt="Motor post in the Spec card look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Spec card</figcaption>
+                    </figure>
+                </div>
+                <ul class="mo-kit-info" aria-label="Motor colours and fonts">
+                    <li><span class="mo-swatch" style="--c:#0B0D10"></span>Ink</li>
+                    <li><span class="mo-swatch" style="--c:#E8432E"></span>Race red</li>
+                    <li><span class="mo-swatch" style="--c:#FFC53D"></span>Signal</li>
+                    <li><span class="mo-swatch" style="--c:#F4F5F7"></span>Paper</li>
+                    <li><span class="mo-swatch" style="--c:#1F6F78"></span>Petrol</li>
+                    <li><i class="fas fa-font" aria-hidden="true"></i>Barlow Condensed + Inter</li>
+                </ul>
+            </div>
+            <div class="mo-kit" data-kit="food">
+                <div class="mo-looks">
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/food-offWhiteFrame.webp" alt="Food post in the Linen frame look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Linen frame</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/food-snapshot.webp" alt="Food post in the Snapshot look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Snapshot</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/food-recipeCard.webp" alt="Food post in the Recipe card look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Recipe card</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/food-darkMoody.webp" alt="Food post in the Dark and moody look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Dark and moody</figcaption>
+                    </figure>
+                </div>
+                <ul class="mo-kit-info" aria-label="Food colours and fonts">
+                    <li><span class="mo-swatch" style="--c:#F3EBDC"></span>Linen</li>
+                    <li><span class="mo-swatch" style="--c:#D2602A"></span>Paprika</li>
+                    <li><span class="mo-swatch" style="--c:#4F7A3A"></span>Basil</li>
+                    <li><span class="mo-swatch" style="--c:#D9A23A"></span>Honey</li>
+                    <li><span class="mo-swatch" style="--c:#2B1E17"></span>Espresso</li>
+                    <li><i class="fas fa-font" aria-hidden="true"></i>Fraunces + Nunito</li>
+                </ul>
+            </div>
+            <div class="mo-kit" data-kit="adventure" hidden>
+                <div class="mo-looks">
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/adventure-filmBorder.webp" alt="Adventure post in the Film border look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Film border</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/adventure-locationStrip.webp" alt="Adventure post in the Location strip look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Location strip</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/adventure-viewfinder.webp" alt="Adventure post in the Viewfinder look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Viewfinder</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/adventure-tripLog.webp" alt="Adventure post in the Trip log look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Trip log</figcaption>
+                    </figure>
+                </div>
+                <ul class="mo-kit-info" aria-label="Adventure colours and fonts">
+                    <li><span class="mo-swatch" style="--c:#17241F"></span>Pine</li>
+                    <li><span class="mo-swatch" style="--c:#E39B2D"></span>Golden hour</li>
+                    <li><span class="mo-swatch" style="--c:#2E8C9E"></span>Glacier</li>
+                    <li><span class="mo-swatch" style="--c:#EFE6D3"></span>Sand</li>
+                    <li><span class="mo-swatch" style="--c:#687A4E"></span>Moss</li>
+                    <li><i class="fas fa-font" aria-hidden="true"></i>Big Shoulders Stencil + Inter</li>
+                </ul>
+            </div>
+            <div class="mo-kit" data-kit="fitness" hidden>
+                <div class="mo-looks">
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/fitness-boldStripe.webp" alt="Fitness post in the Bold stripe look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Bold stripe</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/fitness-statsBar.webp" alt="Fitness post in the Stats bar look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Stats bar</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/fitness-progressRing.webp" alt="Fitness post in the Progress ring look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Progress ring</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/fitness-voltPoster.webp" alt="Fitness post in the Volt poster look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Volt poster</figcaption>
+                    </figure>
+                </div>
+                <ul class="mo-kit-info" aria-label="Fitness colours and fonts">
+                    <li><span class="mo-swatch" style="--c:#101114"></span>Ink</li>
+                    <li><span class="mo-swatch" style="--c:#C6F432"></span>Volt</li>
+                    <li><span class="mo-swatch" style="--c:#FF5A4E"></span>Coral</li>
+                    <li><span class="mo-swatch" style="--c:#F2F2EE"></span>Chalk</li>
+                    <li><span class="mo-swatch" style="--c:#3A3D44"></span>Graphite</li>
+                    <li><i class="fas fa-font" aria-hidden="true"></i>Unbounded + Inter</li>
+                </ul>
+            </div>
+            <div class="mo-kit" data-kit="gaming" hidden>
+                <div class="mo-looks">
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/gaming-hudFrame.webp" alt="Gaming post in the HUD frame look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>HUD frame</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/gaming-neonGlow.webp" alt="Gaming post in the Neon glow look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Neon glow</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/gaming-liveBadge.webp" alt="Gaming post in the Live badge look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Live badge</figcaption>
+                    </figure>
+                    <figure class="mo-polaroid">
+                        <img src="assets/motif/looks/gaming-matchStats.webp" alt="Gaming post in the Match stats look" width="576" height="720" loading="lazy" decoding="async">
+                        <figcaption>Match stats</figcaption>
+                    </figure>
+                </div>
+                <ul class="mo-kit-info" aria-label="Gaming colours and fonts">
+                    <li><span class="mo-swatch" style="--c:#0D0B1A"></span>Void</li>
+                    <li><span class="mo-swatch" style="--c:#A259FF"></span>Neon</li>
+                    <li><span class="mo-swatch" style="--c:#22D3EE"></span>Cyan</li>
+                    <li><span class="mo-swatch" style="--c:#FF4FA3"></span>Hot pink</li>
+                    <li><span class="mo-swatch" style="--c:#EDEBFF"></span>Mist</li>
+                    <li><i class="fas fa-font" aria-hidden="true"></i>Pixelify Sans + Inter</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+        <div class="app-wrap">
+            <div class="section-head" data-aos="fade-up">
+                <h2>Less fiddling, more posting</h2>
+                <p class="mo-hand">the boring bits, already done</p>
+            </div>
+            <div class="gallery-viewport gallery-viewport--cards">
+                <button type="button" class="gallery-btn gallery-btn--prev" aria-label="Previous features"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                <div class="feature-grid feature-swipe" tabindex="0" aria-label="Features, scroll sideways for more">
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-magic" aria-hidden="true"></i></div>
+                        <h3>Opens already branded</h3>
+                        <p>Pick a photo and your brand is on it before you've done anything. Swap the look, or change one part: frame, banner, backdrop, logo or handle.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-paw" aria-hidden="true"></i></div>
+                        <h3>A signature that's yours</h3>
+                        <p>Cut out your pet, your mug or your car once, and it goes on every post. People know it's you before they read the name.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-crop-alt" aria-hidden="true"></i></div>
+                        <h3>One post, every shape</h3>
+                        <p>Square, feed, grid, story and wide. Tap one and your post fits itself to it, without starting again.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-exclamation-triangle" aria-hidden="true"></i></div>
+                        <h3>A warning, with a fix</h3>
+                        <p>Motif tells you when your branding covers a face, and moves it out of the way when you tap Fix.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-expand-alt" aria-hidden="true"></i></div>
+                        <h3>See it before it goes out</h3>
+                        <p>Preview every post full screen, videos and loops playing, before anything is saved.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-pen-nib" aria-hidden="true"></i></div>
+                        <h3>Words and captions</h3>
+                        <p>Write on a post, add a caption and keep your hashtags ready. With Apple Intelligence, Motif can write the caption for you, on your device.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+                        <h3>A whole shoot at once <span class="mo-pro">Pro</span></h3>
+                        <p>Brand up to 50 photos and videos together. Or join up to 20 as a carousel, with one backdrop running across every slide.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-film" aria-hidden="true"></i></div>
+                        <h3>Videos, loops and GIFs <span class="mo-pro">Pro</span></h3>
+                        <p>Moving backdrops, your own short sound at the start, and an intro and end card in your look.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-closed-captioning" aria-hidden="true"></i></div>
+                        <h3>Subtitles in your style <span class="mo-pro">Pro</span></h3>
+                        <p>Written from what's said in your video, on your device. Show whole lines, or go word by word.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-th-large" aria-hidden="true"></i></div>
+                        <h3>Several on one post</h3>
+                        <p>Up to five photos and videos in a collage with borders you slide, or up to three set out apart.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-bookmark" aria-hidden="true"></i></div>
+                        <h3>Recipes and seasonal looks <span class="mo-pro">Pro</span></h3>
+                        <p>Keep a shoot's whole set-up and start the next one from it. Give autumn or the holidays a look of their own.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon"><i class="fas fa-share-square" aria-hidden="true"></i></div>
+                        <h3>Brand it from anywhere</h3>
+                        <p>Send photos to Motif from another app's share sheet, or ask Siri to brand your latest one.</p>
+                    </div>
+                </div>
+                <button type="button" class="gallery-btn gallery-btn--next" aria-label="Next features"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- STICKERS: Percy the cat in every finish, drawn by the app -->
+    <section class="section" id="stickers">
+        <div class="app-wrap">
+            <div class="section-head" data-aos="fade-up">
+                <h2>Stickers that catch the light</h2>
+                <p class="mo-hand">this is Percy, in all 20</p>
+                <p>Make them from your photos, from emoji or from ready-made packs, in 20 finishes. Tilt your phone and the <span class="mo-pro">Pro</span> ones move, and they keep moving in your loops, GIFs and videos.</p>
+            </div>
+            <ul class="mo-finishes">
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/holographic.webp)"></span>Holographic <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/shiny.webp)"></span>Shiny <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/glitter.webp)"></span>Glitter <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/lenticular.webp)"></span>Lenticular <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/metal.webp)"></span>Metal foil <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/crackedIce.webp)"></span>Cracked ice <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/pearl.webp)"></span>Pearl <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/shaker.webp)"></span>Shaker <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/neon.webp)"></span>Neon <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker mo-sticker--moves" style="--s:url(/assets/motif/finishes/heat.webp)"></span>Heat <span class="mo-pro">Pro</span></li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/matte.webp)"></span>Matte</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/glossy.webp)"></span>Glossy</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/textured.webp)"></span>Textured</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/crumpled.webp)"></span>Crumpled</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/puffy.webp)"></span>Puffy</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/halftone.webp)"></span>Halftone</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/misprint.webp)"></span>Misprint</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/kraft.webp)"></span>Kraft</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/patch.webp)"></span>Patch</li>
+                <li><span class="mo-sticker" style="--s:url(/assets/motif/finishes/worn.webp)"></span>Worn</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="section" id="screens">
+        <div class="app-wrap">
+            <div class="section-head" data-aos="fade-up">
+                <h2>Have a flick through</h2>
+                <p class="mo-hand">straight from the app</p>
+            </div>
+            <div class="gallery-viewport">
+                <button type="button" class="gallery-btn gallery-btn--prev" aria-label="Previous screenshots"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                <ul class="gallery-track" tabindex="0" aria-label="Motif screenshots">
+                        <li class="gallery-item">
+                            <img src="assets/motif/one-tap.webp" alt="A photo of a drone opened in Motif with the brand already on it" width="603" height="1311" loading="lazy" decoding="async">
+                            <p class="gallery-caption"><b>Your brand in one tap</b>A photo opens with your brand on it.</p>
+                        </li>
+                        <li class="gallery-item">
+                            <img src="assets/motif/whole-shoot.webp" alt="Twelve photos branded together in Motif, with the second one on show" width="603" height="1311" loading="lazy" decoding="async">
+                            <p class="gallery-caption"><b>A whole shoot</b>All 12 in the same look, checked one by one.</p>
+                        </li>
+                        <li class="gallery-item">
+                            <img src="assets/motif/niches.webp" alt="Motif&#x27;s set-up screen for choosing a niche, with Tech picked" width="603" height="1311" loading="lazy" decoding="async">
+                            <p class="gallery-caption"><b>What do you post?</b>Seven niches, each with colours, fonts and stickers.</p>
+                        </li>
+                        <li class="gallery-item">
+                            <img src="assets/motif/shapes.webp" alt="Motif&#x27;s Format card with square, feed, grid, story and wide shapes" width="603" height="1311" loading="lazy" decoding="async">
+                            <p class="gallery-caption"><b>Every shape</b>Tap a shape and the post fits itself.</p>
+                        </li>
+                        <li class="gallery-item">
+                            <img src="assets/motif/stickers.webp" alt="Making a holographic sticker of a microphone in Motif" width="603" height="1311" loading="lazy" decoding="async">
+                            <p class="gallery-caption"><b>Sticker maker</b>Cut something out, pick an edge and a finish.</p>
+                        </li>
+                        <li class="gallery-item">
+                            <img src="assets/motif/preview.webp" alt="Motif&#x27;s Preview playing a branded video of a record player" width="603" height="1311" loading="lazy" decoding="async">
+                            <p class="gallery-caption"><b>Preview</b>Press play. Nothing's saved yet.</p>
+                        </li>
+                        <li class="gallery-item">
+                            <img src="assets/motif/brand.webp" alt="The Brand page in Motif with colours, looks, signature and stickers" width="603" height="1311" loading="lazy" decoding="async">
+                            <p class="gallery-caption"><b>Your brand</b>Change it once and it's changed everywhere.</p>
+                        </li>
+                </ul>
+                <button type="button" class="gallery-btn gallery-btn--next" aria-label="Next screenshots"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+            </div>
+            <figure class="mo-ipad" data-aos="fade-up">
+                <img src="assets/motif/ipad.webp" alt="Motif on iPad: a branded photo of headphones with every shape under it and its parts listed beside it" width="1376" height="1032" loading="lazy" decoding="async">
+                <figcaption class="gallery-caption"><b>Room to spread out on iPad</b>Your posts, the one you're on and every part of its look, side by side.</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section mo-moment" id="pricing">
+        <div class="app-wrap">
+            <div class="section-head" data-aos="fade-up">
+                <h2>Put it on every post</h2>
+                <p class="mo-hand">free to start, and never a Motif watermark</p>
+            </div>
+            <div class="split">
+                <div class="pricing-card">
+                    <h3>Motif</h3>
+                    <div class="price">Free</div>
+                    <p class="price-note">For one post at a time.</p>
+                    <ul>
+                        <li>One photo at a time, in every shape</li>
+                        <li>One of the seven niches, with all its looks</li>
+                        <li>Your logo, colours, fonts, handles and signature</li>
+                        <li>Ten sticker finishes</li>
+                        <li>Words, captions and hashtags</li>
+                        <li>See videos and moving posts branded before you decide</li>
+                        <li>No account and no adverts</li>
+                    </ul>
+                </div>
+                <div class="pricing-card pricing-card--pro">
+                    <h3>Motif <span class="mo-pro">Pro</span></h3>
+                    <div class="price">£34.99<span>/year</span></div>
+                    <p class="price-alt">or £6.99/month. Yearly saves 58%.</p>
+                    <ul>
+                        <li>Everything in Free</li>
+                        <li>Videos, video loops and GIFs</li>
+                        <li>A whole shoot at once, up to 50</li>
+                        <li>A second niche, or one of your own</li>
+                        <li>Ten more finishes, the ones that move</li>
+                        <li>Saved looks and recipes</li>
+                        <li>Up to 3 brand profiles</li>
+                        <li>The Foil and Marquee app icons</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="app-wrap">
+            <div class="section-head" data-aos="fade-up">
+                <h2>Good questions</h2>
+                <p class="mo-hand">and short answers</p>
+            </div>
+            <div class="faq">
+                <div class="faq-item">
+                    <button class="faq-q">Which devices does Motif support? <i class="fas fa-chevron-down chev"></i></button>
+                    <div class="faq-a"><div>Motif runs on iPhone and iPad with iOS 26 or later, with a layout of its own for the bigger screen. Captions written for you need a device with Apple Intelligence.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">When is it coming out? <i class="fas fa-chevron-down chev"></i></button>
+                    <div class="faq-a"><div>Soon. There's no date yet, but this page will have the download link as soon as Motif is on the App Store.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Is it another template editor? <i class="fas fa-chevron-down chev"></i></button>
+                    <div class="faq-a"><div>No. Edit your photos and videos wherever you like. Motif is the last step: it puts your logo, colours, frame, handle and signature on them, so everything you post looks like yours.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Does Motif add its own watermark? <i class="fas fa-chevron-down chev"></i></button>
+                    <div class="faq-a"><div>Never, on the free version or on Pro. The only name on your posts is your own.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Are my photos private? <i class="fas fa-chevron-down chev"></i></button>
+                    <div class="faq-a"><div>Yes. Your photos and videos are branded on your device, and nothing is uploaded to us. There's no account and there are no adverts. Your brand syncs to your other devices through your own private iCloud.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">What happens to my stickers and looks if I cancel Pro? <i class="fas fa-chevron-down chev"></i></button>
+                    <div class="faq-a"><div>You keep what you've made. Stickers you saved keep their finish, saved looks and recipes still work, and extra brand profiles and a second niche stay. You'd need Pro again to share videos or more than one post at a time, or to save new ones.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">How do I get help? <i class="fas fa-chevron-down chev"></i></button>
+                    <div class="faq-a"><div>Email <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a> and I'll get back to you.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+        <div class="app-wrap">
+            <p><span class="mo-label"><i class="fab fa-apple" aria-hidden="true"></i> Coming soon to the App Store</span></p>
+            <p class="mo-hand">made with 🧡 in Norfolk, UK</p><br>
+            <small>&copy; Motif <span id="year"></span> · Made by Ryan Mottram · <a href="motif-privacy.html">Privacy</a> · <a href="apps.html">All apps</a></small>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
+    <script src="scripts/app.js?v=20261222"></script>
+    <script src="scripts/motif-demo.js?v=20261222"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/assets/motif/motif-icon.png">
+    <title>Privacy Policy | Motif</title>
+    <meta name="description" content="What Motif does with your photos, your brand and your purchases.">
+
+    <link rel="canonical" href="https://rmottram.github.io/motif-privacy">
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rmottram.github.io/motif-privacy">
+    <meta property="og:title" content="Privacy Policy | Motif">
+    <meta property="og:description" content="What Motif does with your photos, your brand and your purchases.">
+    <meta property="og:image" content="https://rmottram.github.io/assets/og/motif-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Motif: your brand on a post in one tap">
+    <meta property="og:site_name" content="Ryan Mottram">
+    <meta property="og:locale" content="en_GB">
+
+    <!-- Twitter / X card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privacy Policy | Motif">
+    <meta name="twitter:description" content="What Motif does with your photos, your brand and your purchases.">
+    <meta name="twitter:image" content="https://rmottram.github.io/assets/og/motif-og.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- The app's own three: Bricolage for titles, Inter for the rest, Caveat for hints -->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700..800&family=Caveat:wght@700&family=Inter:wght@400..800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/cd101d4302.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
+    <link rel="stylesheet" href="css/app.css?v=20261222">
+
+    <!-- Browser chrome follows the page -->
+    <meta name="theme-color" content="#FBF6EC" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#292623" media="(prefers-color-scheme: dark)">
+
+    <!-- Apply a saved choice before first paint, so the page never flashes
+         the wrong theme. One choice covers every app page with the toggle. -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('jb-theme');
+                if (saved === 'dark' || saved === 'light') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) { /* private mode: fall back to the system setting */ }
+        })();
+    </script>
+</head>
+
+<body class="app-page theme-motif">
+
+    <!-- NAV -->
+    <nav class="app-nav">
+        <a class="brand" href="motif.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Motif</span>
+        </a>
+        <div class="nav-links">
+            <a href="motif.html#how-it-works"><i class="fas fa-hand-pointer" aria-hidden="true"></i><span>One tap</span></a>
+            <a href="motif.html#looks"><i class="fas fa-palette" aria-hidden="true"></i><span>Looks</span></a>
+            <a href="motif.html#features"><i class="fas fa-th-large" aria-hidden="true"></i><span>Features</span></a>
+            <a href="motif.html#stickers"><i class="fas fa-sticky-note" aria-hidden="true"></i><span>Stickers</span></a>
+            <a href="motif.html#screens"><i class="fas fa-mobile-alt" aria-hidden="true"></i><span>Screens</span></a>
+            <a href="motif.html#pricing"><i class="fas fa-tag" aria-hidden="true"></i><span>Pricing</span></a>
+            <a href="motif.html#faq"><i class="fas fa-question-circle" aria-hidden="true"></i><span>FAQ</span></a>
+            <button class="theme-toggle" type="button" data-theme-toggle
+                    aria-label="Switch between light and dark">
+                <i class="fas fa-moon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero hero--flush">
+        <h1 data-aos="fade-up">Privacy policy</h1>
+        <p class="tagline" data-aos="fade-up" data-aos-delay="60">
+            Your photos, videos and brand stay on your device and in your own iCloud. We never receive them.
+        </p>
+        <p class="policy-updated" data-aos="fade-up" data-aos-delay="120">Last updated: 22 December 2026</p>
+    </header>
+
+    <!-- POLICY -->
+    <section class="section section--tight">
+        <div class="app-wrap">
+            <div class="prose policy">
+
+                <h2 id="at-a-glance">In short</h2>
+                <ul class="policy-glance">
+                    <li><i class="fas fa-mobile-alt" aria-hidden="true"></i><span><strong>It stays with you.</strong> Your photos, videos and brand stay on your device and in your own iCloud. We never receive them.</span></li>
+                    <li><i class="fas fa-user-slash" aria-hidden="true"></i><span><strong>No account, no adverts, no tracking.</strong> Motif doesn't follow you across other apps or websites.</span></li>
+                    <li><i class="fas fa-receipt" aria-hidden="true"></i><span><strong>Purchases use a random ID.</strong> Apple takes the payment for Motif Pro. A company called RevenueCat keeps a record of it under a random ID, so Motif knows you have Pro.</span></li>
+                    <li><i class="fas fa-share-square" aria-hidden="true"></i><span><strong>You decide what leaves.</strong> A post leaves your device only when you share it, and it goes where you send it.</span></li>
+                </ul>
+
+                <nav class="policy-toc" aria-label="Contents">
+                    <b>Contents</b>
+                    <ol>
+                        <li><a href="#who-we-are">Who we are</a></li>
+                        <li><a href="#what-stays-with-you">What stays with you</a></li>
+                        <li><a href="#photos-and-camera">Photos and camera</a></li>
+                        <li><a href="#faces-cut-outs-captions-and-subtitles">Faces, cut-outs, captions and subtitles</a></li>
+                        <li><a href="#purchases">Purchases</a></li>
+                        <li><a href="#when-you-share-a-post">When you share a post</a></li>
+                        <li><a href="#crash-reports">Crash reports</a></li>
+                        <li><a href="#how-long-data-is-kept-and-deleting-it">How long data is kept, and deleting it</a></li>
+                        <li><a href="#your-rights">Your rights</a></li>
+                        <li><a href="#children">Children</a></li>
+                        <li><a href="#changes-to-this-policy">Changes to this policy</a></li>
+                    </ol>
+                </nav>
+
+                <h2 id="who-we-are">Who we are</h2>
+                <p>Motif is an app for iPhone and iPad that puts your brand on your photos and videos. It's made by Ryan Mottram ("we" on this page), who is responsible for the personal data described here. You can reach us at <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a>.</p>
+
+                <h2 id="what-stays-with-you">What stays with you</h2>
+                <p>Motif does its work on your device. We can't see any of this:</p>
+                <ul>
+                  <li><strong>Your brand:</strong> your name, handles, logo, colours, fonts, signature, stickers, drawings and saved looks.</li>
+                  <li><strong>Your photos and videos:</strong> the ones you brand, and the finished posts.</li>
+                  <li><strong>Your words:</strong> captions, and anything you write on a post.</li>
+                  <li><strong>Your settings:</strong> for example, where you last shared to.</li>
+                </ul>
+                <p>If you're signed in to iCloud, Apple keeps a copy of your brand (stickers cut from your photos included) and most of your settings in your private iCloud storage, so they reach your other devices. We can't open your iCloud storage. The photos and videos you brand aren't part of that copy.</p>
+
+                <h2 id="photos-and-camera">Photos and camera</h2>
+                <ul>
+                  <li><strong>Photos you pick:</strong> when you choose photos yourself, Motif gets only the ones you choose.</li>
+                  <li><strong>Your photo library:</strong> if you ask Motif to show your new photos, or use the shortcut that brands your latest one, it asks for access to your library. It uses this to find and open your recent photos, on your device.</li>
+                  <li><strong>Saving:</strong> Motif asks before it adds finished posts to Photos.</li>
+                  <li><strong>Camera:</strong> used only when you take a photo for a sticker or a design.</li>
+                </ul>
+                <p>You can change these at any time in your device's Settings, under Motif.</p>
+
+                <h2 id="faces-cut-outs-captions-and-subtitles">Faces, cut-outs, captions and subtitles</h2>
+                <p>Motif looks for faces so it can warn you when part of your design covers one. It finds where a face is, never whose it is, and doesn't keep the result. Cutting a subject out of a photo, and writing a caption for you, also happen on your device using Apple's built-in technology. Nothing is sent to us or to an AI company.</p>
+                <p>If you ask for subtitles, Motif asks to use speech recognition, then writes them from the sound in your video on your device only. The sound isn't sent to Apple or to us.</p>
+                <p>Image Playground, which you can use to make a picture for a sticker or a design, is Apple's own feature. Apple's privacy terms cover what you type and make there.</p>
+
+                <h2 id="purchases">Purchases</h2>
+                <p>Apple handles payment for Motif Pro. We never see your name, card or Apple Account details.</p>
+                <p>We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to show the right prices and to check whether you have Pro. Motif contacts RevenueCat when you use the app, even if you haven't bought anything. RevenueCat receives:</p>
+                <ul>
+                  <li>a random ID made for your copy of Motif, which isn't your name, email or Apple Account</li>
+                  <li>your Motif purchases: which plan, when it started, when it renews or ends, and any free trial or refund</li>
+                  <li>an identifier Apple gives your device for our apps only, which can't be used to follow you in other companies' apps</li>
+                  <li>technical details: your device model, iOS version, Motif version, language and App Store country</li>
+                  <li>your answer, if you cancel from Motif and choose to tell us why</li>
+                  <li>your IP address, as with any internet connection</li>
+                </ul>
+                <p>We use this to run Pro, to help if a purchase goes wrong, and to count how many people subscribe. RevenueCat works on our behalf, and its agreement with us requires it, and the companies it uses, to protect this data. We don't sell it or use it for advertising.</p>
+
+                <h2 id="when-you-share-a-post">When you share a post</h2>
+                <p>Motif hands a post to the place you choose, such as Photos, Instagram, TikTok or another app. From then on, that app's own privacy policy applies.</p>
+                <p><strong>Location:</strong> branded photos and videos don't carry the place they were taken, even if your camera recorded it in the original.</p>
+
+                <h2 id="crash-reports">Crash reports</h2>
+                <p>If you've chosen to share analytics with app developers in your device's settings, Apple gives us crash reports and usage figures that don't identify you. You can turn this off in Settings, under Privacy &amp; Security.</p>
+
+                <h2 id="how-long-data-is-kept-and-deleting-it">How long data is kept, and deleting it</h2>
+                <ul>
+                  <li><strong>On your device:</strong> deleting Motif deletes everything it kept there. Posts you saved to Photos stay in Photos.</li>
+                  <li><strong>In iCloud:</strong> in your device's Settings, tap your name, then iCloud, find Motif in your iCloud storage and delete its data.</li>
+                  <li><strong>Purchase records:</strong> kept for as long as we need them to run Pro and keep our accounts. Email us to have yours deleted sooner, and we'll do so unless the law says we must keep them. The records don't have your name on them, so please include your User ID (in Motif, under Brand, then Motif Pro, if you have Pro) or the order number from your Apple receipt. Deleting them doesn't cancel a subscription: do that in Motif, under Brand, then Motif Pro, or in your App Store subscriptions.</li>
+                </ul>
+
+                <h2 id="your-rights">Your rights</h2>
+                <p>You can ask us for a copy of the data we hold about you, to correct or delete it, or to stop or limit how we use it. Email <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a> and we'll reply within a month.</p>
+                <p>If you're in the UK or the European Economic Area, the law asks us to say why we're allowed to use this data. If you buy Pro, we need it to give you what you paid for. If you haven't, we have a legitimate interest in checking whether you have Pro and showing you the right prices.</p>
+                <p>RevenueCat is in the United States. Where the law requires it, data sent there is protected by standard contract terms approved for that purpose.</p>
+                <p>If you're unhappy with how we've handled your data, please tell us first. You can also complain to your data protection authority. In the UK, that's the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
+
+                <h2 id="children">Children</h2>
+                <p>Motif isn't aimed at children under 13, and we don't knowingly collect their data. If you think a child's purchase data has reached us, email us and we'll delete it.</p>
+
+                <h2 id="changes-to-this-policy">Changes to this policy</h2>
+                <p>If what Motif does with data changes, we'll update this page and the date at the top before the change reaches you.</p>
+
+                <p class="policy-callout">Questions? Email <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+        <div class="app-wrap">
+            <p><span class="mo-label"><i class="fab fa-apple" aria-hidden="true"></i> Coming soon to the App Store</span></p>
+            <p class="mo-hand">made with 🧡 in Norfolk, UK</p><br>
+            <small>&copy; Motif <span id="year"></span> · Made by Ryan Mottram · <a href="motif.html">Motif</a> · <a href="apps.html">All apps</a></small>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
+    <script src="scripts/app.js?v=20261222"></script>
+</body>
+</html>

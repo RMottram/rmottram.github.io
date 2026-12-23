@@ -32,12 +32,12 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Nunito for the page; Quicksand and Playpen Sans so each app card
-         can render in its own app's typeface -->
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
+    <!-- Nunito for the page; the rest so each app card can render in its
+         own app's typeface -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Playpen+Sans:wght@100..800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700..800&family=Inter:wght@400..800&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/cd101d4302.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
-    <link rel="stylesheet" href="css/app.css?v=20261127">
+    <link rel="stylesheet" href="css/app.css?v=20261222">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,6 +55,12 @@
       "position": 2,
       "url": "https://rmottram.github.io/wisppad",
       "name": "Wisppad"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://rmottram.github.io/motif",
+      "name": "Motif"
     }
   ]
 }
@@ -103,6 +109,15 @@
                     <span class="go">View app <i class="fas fa-arrow-right"></i></span>
                 </a>
 
+                <!-- Motif -->
+                <a class="app-card theme-motif" href="motif.html" data-aos="fade-up" data-aos-delay="160">
+                    <img src="assets/motif/motif-icon.webp" alt="Motif icon" width="512" height="512" loading="lazy" decoding="async">
+                    <span class="app-cat">iOS · Graphics &amp; Design</span>
+                    <h3>Motif</h3>
+                    <p>Put your logo, colours, frame and signature on your photos and videos in one tap. Coming soon.</p>
+                    <span class="go">View app <i class="fas fa-arrow-right"></i></span>
+                </a>
+
                 <!-- Duplicate a block above to add the next app -->
 
             </div>
@@ -121,6 +136,6 @@
     </footer>
 
     <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
-    <script src="scripts/app.js?v=20261127"></script>
+    <script src="scripts/app.js?v=20261222"></script>
 </body>
 </html>
