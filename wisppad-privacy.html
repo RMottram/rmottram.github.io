@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wisppad | Privacy Policy</title>
-    <meta name="description" content="How Wisppad handles your notes. Your notes stay on your device and in your own iCloud account. No selling, no profiling, no advertising.">
+    <meta name="description" content="How Wisppad handles your notes: what stays on your device and in your iCloud, what the app sends, and how to turn analytics off.">
 
     <link rel="canonical" href="https://rmottram.github.io/wisppad-privacy">
 
@@ -12,7 +12,7 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://rmottram.github.io/wisppad-privacy">
     <meta property="og:title" content="Wisppad | Privacy Policy">
-    <meta property="og:description" content="How Wisppad handles your notes. Your notes stay on your device and in your own iCloud account. No selling, no profiling, no advertising.">
+    <meta property="og:description" content="How Wisppad handles your notes: what stays on your device and in your iCloud, what the app sends, and how to turn analytics off.">
     <meta property="og:image" content="https://rmottram.github.io/assets/og/wisppad-og.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
     <!-- Twitter / X card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Wisppad | Privacy Policy">
-    <meta name="twitter:description" content="How Wisppad handles your notes. Your notes stay on your device and in your own iCloud account. No selling, no profiling, no advertising.">
+    <meta name="twitter:description" content="How Wisppad handles your notes: what stays on your device and in your iCloud, what the app sends, and how to turn analytics off.">
     <meta name="twitter:image" content="https://rmottram.github.io/assets/og/wisppad-og.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/cd101d4302.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
-    <link rel="stylesheet" href="./css/app.css">
+    <link rel="stylesheet" href="./css/app.css?v=20261228">
 </head>
 
 <body class="app-page theme-wisppad">
@@ -54,9 +54,9 @@
     <header class="hero hero--flush">
         <h1 data-aos="fade-up">Privacy Policy</h1>
         <p class="tagline" data-aos="fade-up" data-aos-delay="60">
-            Your notes stay on your device. Wisp promises to collect as little as data as possible.
+            Your notes are yours. Here's what Wisppad keeps, what it sends, and how to turn it off.
         </p>
-        <p class="policy-updated" data-aos="fade-up" data-aos-delay="120">Last updated: 28 July 2026</p>
+        <p class="policy-updated" data-aos="fade-up" data-aos-delay="120">Last updated: 28 December 2026</p>
     </header>
 
     <!-- POLICY -->
@@ -64,62 +64,117 @@
         <div class="app-wrap">
             <div class="prose policy">
 
-                <h2>Overview</h2>
-                <p>Wisppad ("the app", "me", "I") is a note taking app for quick, temporary thoughts. This policy explains what data the app handles, why, and your choices. We've built Wisppad to keep your notes on your device and to collect as little as possible.</p>
-
-                <h2>Your notes stay on your device</h2>
-                <p>The notes you create, including text, checklists, voice recordings, code snippets, scanned text, and doodles are stored locally on your device. I do not upload, read, or have access to the content of your notes.</p>
-                <p>If you are signed in to iCloud, your notes and app data may be synced across your own devices using Apple's iCloud. This data is handled by Apple under Apple's Privacy Policy and is not accessible to me.</p>
-                <p>Notes automatically fade and are deleted after a duration you choose. Deleted notes are removed from the app.</p>
-
-                <h2>Settings sync</h2>
-                <p>A small set of app settings (your auto delete duration, reminder preferences, and code theme) is synced through your private iCloud account so your preferences stay consistent across your devices. These settings contain no note content and no personal information.</p>
-
-                <h2>Analytics</h2>
-                <p>Wisppad uses PostHog to understand how the app is used so I can improve it. PostHog collects anonymous, aggregated usage events such as:</p>
-                <ul>
-                    <li>Which note types are created or activated (e.g. text, maths, voice), not the content.</li>
-                    <li>App interactions such as opening the menu, changing settings, or navigating between notes.</li>
-                    <li>Onboarding completion and feature usage.</li>
-                    <li>Purchase-related events (e.g. paywall viewed, purchase completed).</li>
-                </ul>
-                <p class="policy-callout">These events never include the text or contents of your notes, your voice recordings, scanned images, or photos.</p>
-                <p>Analytics data is processed by PostHog on my behalf. See <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog's Privacy Policy</a>.</p>
-
-                <h2>Purchases and subscriptions</h2>
-                <p>In-app purchases and subscriptions are handled through Apple's App Store and managed using RevenueCat, which processes purchase and subscription status on my behalf. I do not receive or store your payment card details, payment is handled entirely by Apple. See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a>.</p>
-
-                <h2>Currency conversion</h2>
-                <p>The maths/currency feature fetches up-to-date exchange rates from a third-party service (exchangerate-api.com). These requests retrieve general market rates only and do not send any of your notes, amounts, or personal information to that service. See <a href="https://www.exchangerate-api.com/terms" target="_blank" rel="noopener">ExchangeRate-API's terms</a>.</p>
-
-                <h2>Device permissions</h2>
-                <p>Wisppad only requests permissions when you use the related feature:</p>
-                <ul>
-                    <li><strong>Camera</strong> — to scan text into a note (OCR). Processing happens on your device.</li>
-                    <li><strong>Photo Library</strong> — to import an image for text scanning, if you choose to.</li>
-                    <li><strong>Microphone</strong> — to record voice notes, stored locally on your device.</li>
-                    <li><strong>Notifications</strong> — to remind you before a note is auto-deleted. These are local notifications scheduled on your device.</li>
-                </ul>
-                <p>You can change or revoke any of these permissions at any time in your device's Settings.</p>
-
-                <h2>Data I do not collect</h2>
-                <p>I do not sell your data. I do not collect your name, email, contacts, or precise location, and I do not use your notes for advertising or profiling.</p>
-
-                <h2>Data retention</h2>
-                <ul>
-                    <li><strong>Notes</strong> — stored on your device and deleted automatically after your chosen duration, or when you remove them.</li>
-                    <li><strong>Analytics</strong> — retained by PostHog in aggregated form for as long as needed to improve the app.</li>
-                    <li><strong>Purchase records</strong> — retained by Apple and RevenueCat as required to manage your subscription.</li>
+                <h2 id="at-a-glance">At a glance</h2>
+                <ul class="policy-glance">
+                    <li><i class="fas fa-user-slash" aria-hidden="true"></i><span><strong>No account.</strong> You never sign up or give your name or email to use Wisppad.</span></li>
+                    <li><i class="fas fa-ghost" aria-hidden="true"></i><span><strong>Your notes stay yours.</strong> They're stored on your device and, if you use iCloud, in your own private iCloud.</span></li>
+                    <li><i class="fas fa-chart-bar" aria-hidden="true"></i><span><strong>Analytics you can turn off.</strong> Usage events and session recordings help me improve the app. Text and pictures are covered up in recordings, but version 1.1 and earlier don't cover up doodles or videos.</span></li>
+                    <li><i class="fas fa-ban" aria-hidden="true"></i><span><strong>No adverts, no selling.</strong> Wisppad shows no adverts, and I never sell your data.</span></li>
                 </ul>
 
-                <h2>Children's privacy</h2>
-                <p>Wisppad is not directed at children under 13 (or the minimum age required in your country), and we do not knowingly collect personal information from them.</p>
+                <nav class="policy-toc" aria-label="Contents">
+                    <b>Contents</b>
+                    <ol>
+                        <li><a href="#who">Who I am</a></li>
+                        <li><a href="#your-notes">Your notes</a></li>
+                        <li><a href="#icloud">iCloud sync</a></li>
+                        <li><a href="#permissions">Permissions</a></li>
+                        <li><a href="#analytics">Analytics and session recordings</a></li>
+                        <li><a href="#layers">Ad measurement in version 1.1 and earlier</a></li>
+                        <li><a href="#purchases">Purchases</a></li>
+                        <li><a href="#internet">Other internet connections</a></li>
+                        <li><a href="#legal">Legal basis and where data goes</a></li>
+                        <li><a href="#deletion">Keeping and deleting data</a></li>
+                        <li><a href="#rights">Your rights</a></li>
+                        <li><a href="#changes">Children and changes</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ol>
+                </nav>
 
-                <h2>Your rights</h2>
-                <p>Depending on where you live (e.g. under GDPR or CCPA), you may have rights to access, correct, or delete your data. Because your notes live on your device, you can delete them directly in the app or by removing the app. For analytics or other requests, contact me at <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a>.</p>
+                <h2 id="who">1. Who I am</h2>
+                <p>Wisppad is made by me, Ryan Mottram, an independent developer in the United Kingdom. I'm responsible for your data under UK data protection law.</p>
 
-                <h2>Changes to this policy</h2>
-                <p>I may update this policy from time to time. Material changes will be reflected by updating the "Last updated" date above and, where appropriate, noting it within the app.</p>
+                <h2 id="your-notes">2. Your notes</h2>
+                <p>Everything you put in a note is stored on your device: text, lists, links, scanned text, voice recordings, photos, videos and doodles.</p>
+                <p class="policy-callout">I don't run any servers that store your notes. They stay on your devices and in your own iCloud.</p>
+                <p>Widgets and notifications are made on your device, and can show part of a note on your Home Screen or Lock Screen. A note you've locked only shows as "Locked note" in widgets.</p>
+
+                <h2 id="icloud">3. iCloud sync</h2>
+                <p>If you're signed in to iCloud, Wisppad syncs the text of your notes, with their ticks, links and timings, between your devices through your own <strong>private iCloud database</strong>. A few settings sync too: how long notes last, reminders, the code theme and any toolbars you make.</p>
+                <p><strong>Voice recordings, photos, videos and doodles don't sync.</strong> They stay on the device where you made them.</p>
+                <p>Your iCloud belongs to your Apple Account and is covered by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's privacy policy</a>. I can't read it. To stop syncing, turn off Wisppad under Settings &gt; [your name] &gt; iCloud on your device.</p>
+
+                <h2 id="permissions">4. Permissions</h2>
+                <p>Wisppad only asks for a permission when you use something that needs it. You can change them at any time in iOS Settings.</p>
+                <ul>
+                    <li><strong>Camera</strong>: to scan text, and to take photos and videos for a note. Text is read on your device.</li>
+                    <li><strong>Photos</strong>: you pick photos and videos with Apple's photo picker, so Wisppad only gets the ones you choose.</li>
+                    <li><strong>Microphone</strong>: for voice notes, and the sound on videos.</li>
+                    <li><strong>Notifications</strong>: for timers, reminders and a nudge before a note goes. They're scheduled on your device.</li>
+                    <li><strong>Face ID or Touch ID</strong>: to open notes you've locked. Your device does the check and only tells Wisppad whether it passed.</li>
+                </ul>
+
+                <h2 id="analytics">5. Analytics and session recordings</h2>
+                <p>To find out what's used and where people get stuck, Wisppad sends usage data to <strong>PostHog</strong>, an analytics service, on its servers in the EU. Analytics are on by default. To turn off both the usage data and the recordings, open Wisppad's settings, go to Privacy and switch off Share Usage Analytics. Do this on each device you use.</p>
+                <h3>Usage events</h3>
+                <p>Events record what's done in the app, such as which kinds of note are made (maths or voice, for example), how long a timer is set for, how many links are shared to the app, and when settings, widgets or the Pro page are used. They never include the words in your notes.</p>
+                <p>Each event also carries technical details: app version, device model, iOS version, language, time zone, screen size, and whether you're on Wi-Fi or mobile data.</p>
+                <h3>Session recordings</h3>
+                <p>PostHog also records how the app is used, as captures of Wisppad's own screens. <strong>Text and pictures are covered up on your device before a recording is sent.</strong> Recordings can also list the app's network requests and how long they took.</p>
+                <p class="policy-callout"><strong>Version 1.1 and earlier don't cover up doodles or videos.</strong> If you draw or open a doodle, play a video or use the camera in those versions while analytics are on, it can appear in a recording. Later versions cover these up too.</p>
+                <h3>What it's tied to</h3>
+                <p>Events and recordings are tied to a random ID made by the app, not to your name, email or Apple Account. Like any internet service, PostHog receives your IP address when data is sent, which it may use to estimate a rough location, such as your country or city. Read <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog's privacy policy</a>.</p>
+
+                <h2 id="layers">6. Ad measurement in version 1.1 and earlier</h2>
+                <p>Version 1.1 and earlier also include <strong>Layers</strong>, a service that measures whether adverts for Wisppad lead to installs and purchases. The next version removes it. Until you update, Layers receives:</p>
+                <ul>
+                    <li>each time the app opens, your time zone and a token from Apple that shows whether you came from an App Store advert;</li>
+                    <li>your purchases, whether you have Pro, and the random ID RevenueCat uses for you;</li>
+                    <li>technical details about the app and your device, and your IP address;</li>
+                    <li>your device's advertising identifier, only if you said yes when iOS asked about tracking.</li>
+                </ul>
+                <p>It never receives what's in your notes. The Share Usage Analytics switch doesn't turn Layers off, but updating the app does. You can take back the tracking permission at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. Read <a href="https://layers.com/privacy/" target="_blank" rel="noopener">Layers' privacy policy</a>.</p>
+
+                <h2 id="purchases">7. Purchases</h2>
+                <p>Wisppad Pro is sold through Apple's App Store, which handles your payment. I never see your card details, your name or your email.</p>
+                <p>Wisppad uses <strong>RevenueCat</strong> to check your purchase and unlock Pro. RevenueCat receives a random ID made by the app, your App Store purchase details, and technical details such as the app version and device model. Read <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's privacy policy</a>.</p>
+
+                <h2 id="internet">8. Other internet connections</h2>
+                <p>None of these are sent your notes, but each one sees your IP address, as any website does.</p>
+                <ul>
+                    <li><strong>Exchange rates</strong>: Wisppad downloads currency rates from ExchangeRate-API about once a day. Your sums are worked out on your device. Read <a href="https://www.exchangerate-api.com/terms" target="_blank" rel="noopener">ExchangeRate-API's terms</a>.</li>
+                    <li><strong>News</strong>: when it opens, Wisppad downloads its news section from a file hosted on GitHub. Read <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</li>
+                    <li><strong>Links you save</strong>: Wisppad visits the page to get a picture for its card, and again if you open it. That website's own privacy policy applies.</li>
+                </ul>
+
+                <h2 id="legal">9. Legal basis and where data goes</h2>
+                <p>Under UK and EU data protection law, I rely on:</p>
+                <ul>
+                    <li><strong>My legitimate interest</strong> in improving Wisppad and keeping it working, for analytics and session recordings, and for ad measurement in version 1.1 and earlier. You can turn analytics off at any time.</li>
+                    <li><strong>Your consent</strong>, for the advertising identifier in version 1.1 and earlier.</li>
+                    <li><strong>Providing the service you've asked for</strong>, for purchases and the features you choose to use.</li>
+                </ul>
+                <p>PostHog stores data in the EU. The other services in this policy may process data in other countries, including the United States, under their own privacy policies.</p>
+
+                <h2 id="deletion">10. Keeping and deleting data</h2>
+                <ul>
+                    <li><strong>Notes</strong>: a note is deleted when its time runs out or when you let it go. Versions after 1.1 also delete its recordings, photos, videos and doodles from that device. Notes you scrunch or haunt stay until you delete them.</li>
+                    <li><strong>Files left behind</strong>: version 1.1 and earlier leave a note's recordings, photos, videos and doodles in Wisppad's private storage after the note has gone. In those versions, delete the recording or photo, or rub out the doodle, before the note goes. Later versions clear up files left behind like this after about 30 days, as long as you're signed in to iCloud. They do the same when you delete a note on another of your devices. Deleting the app removes everything stored on that device.</li>
+                    <li><strong>In iCloud</strong>: synced notes stay in your iCloud if you delete the app. To remove them, go to Settings &gt; [your name] &gt; iCloud &gt; Manage Account Storage, choose Wisppad and delete its data. Your device backups may also include Wisppad's files.</li>
+                    <li><strong>Analytics</strong>: turning analytics off stops anything new being sent. Data already collected is kept by PostHog for a limited time and then deleted automatically.</li>
+                    <li><strong>Purchases</strong>: RevenueCat keeps purchase records for as long as needed to manage your purchase and meet legal and tax requirements.</li>
+                </ul>
+
+                <h2 id="rights">11. Your rights</h2>
+                <p>You have the right to ask for a copy of personal data I hold about you, to have it corrected or deleted, and to object to how it's used. Your notes are already in your hands, on your device and in your own iCloud.</p>
+                <p>Analytics and purchase data is tied to random IDs rather than your name, so I may need your help to find yours. If you're unhappy with how your data is handled, you can complain to the UK's <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner's Office</a>.</p>
+
+                <h2 id="changes">12. Children and changes</h2>
+                <p>Wisppad isn't aimed at children under 13, and I don't knowingly collect personal information from them.</p>
+                <p>When Wisppad starts handling data differently, I'll update this policy and the date at the top.</p>
+
+                <h2 id="contact">13. Contact</h2>
+                <p>If you have any questions about this policy or how your data is handled, email <a href="mailto:ryanmottram.dev@gmail.com">ryanmottram.dev@gmail.com</a>.</p>
 
             </div>
         </div>
@@ -128,7 +183,7 @@
     <!-- FOOTER -->
     <footer class="app-footer">
         <div class="app-wrap">
-            <a class="store-badge" href="#" target="_blank" rel="noopener">
+            <a class="store-badge" href="https://apps.apple.com/app/id6795243884" target="_blank" rel="noopener">
                 <img src="./assets/app-store.svg" alt="Download on the App Store">
             </a>
             <div class="socials">

@@ -732,27 +732,31 @@ a:hover { text-decoration: underline; }
    Give <body> (or any element) one of these classes to set its accent.
    Add a new theme here when you add a new app. */
 .theme-apps     { --accent: #66d9ef; --accent-2: #f92672; }
-/* Wisppad brand palette (supplied) */
+/* Wisppad: the app's own colours, from Colour+Wisppad.swift */
 .theme-wisppad {
-    --wp-night:  #120A2A;   /* page background   */
-    --wp-surface:#321B59;   /* cards / info boxes*/
-    --wp-body:   #89A5D6;   /* body text         */
-    --wp-glow:   #D4F0FF;   /* glow on boxes/imgs*/
-    --wp-spectre:#5FEAA8;   /* titles / subtitles*/
+    --wp-night:     #120A2A;   /* the night sky everything's on */
+    --wp-surface:   #321B59;   /* bars, bubbles and boxes */
+    --wp-raised:    #4B2F7E;   /* buttons and selections on those */
+    --wp-white:     #F4F6F9;
+    --wp-ink:       #1A1A24;
+    --wp-light:     #D4F0FF;   /* main buttons */
+    --wp-blue:      #89A5D6;   /* a sheet's glow */
+    --wp-ectoplasm: #8CF5C1;
+    --wp-red:       #FF6B79;   /* a note's last hour */
 
-    --accent:    var(--wp-spectre);
-    --accent-2:  var(--wp-glow);
+    --accent:    var(--wp-light);
+    --accent-2:  var(--wp-light);
     --font: 'Playpen Sans', cursive, system-ui, sans-serif;
 
     --bg:        var(--wp-night);
     --bg-2:      var(--wp-surface);
-    --bg-3:      #3D2268;   /* raised step above surface */
-    --text:      var(--wp-body);
-    --text-dim:  #7C93C4;   /* body, stepped back (AA on the surface) */
-    --heading:   var(--wp-spectre);
-    --border:    #4C447E;
+    --bg-3:      var(--wp-raised);
+    --text:      var(--wp-white);
+    --text-dim:  #C7CDE0;
+    --heading:   var(--wp-white);
+    --border:    var(--wp-raised);
 
-    --radius:    22px;
+    --radius:    24px;
     --radius-sm: 16px;
 }
 /* Palette sampled from the JuiceBox app UI (see assets/juicebox/*.png):
@@ -2092,143 +2096,357 @@ a:hover { text-decoration: underline; }
 /* Screenshots sit directly on the canvas in the app's own frames */
 .theme-juicebox .shots img { border-radius: 28px; }
 
-/* ---------------- WISPPAD: APP-MATCHED UI ----------------
-   Same component structure as the JuiceBox theme, adapted for a dark
-   canvas: raised surface cards,-spectre titles, and a soft cyan glow on
-   boxes and images (--wp-glow). */
-
-/* Nav sits on the night background */
-.theme-wisppad .app-nav {
-    background: color-mix(in srgb, var(--wp-night) 82%, transparent);
-}
-
-/* Cards: raised surface, soft glow instead of a hard shadow */
-.theme-wisppad .feature-card,
-.theme-wisppad .faq-item {
-    background: var(--wp-surface);
-    border: 1px solid var(--border);
-    box-shadow: 0 0 0 1px color-mix(in srgb, var(--wp-glow) 8%, transparent),
-                0 10px 30px rgba(0,0,0,.45);
-}
-.theme-wisppad .feature-card { padding: 26px 24px; }
-.theme-wisppad .feature-card:hover {
-    transform: translateY(-4px);
-    border-color: color-mix(in srgb, var(--wp-glow) 45%, var(--border));
-    box-shadow: 0 0 24px color-mix(in srgb, var(--wp-glow) 22%, transparent),
-                0 14px 36px rgba(0,0,0,.5);
-}
-
-/* Icon badges: circular,-spectre glyph on a tinted well */
-.theme-wisppad .feature-card .icon {
-    width: 46px; height: 46px;
-    border-radius: 50%;
-    background: color-mix(in srgb, var(--wp-spectre) 14%, transparent);
-    color: var(--wp-spectre);
-    font-size: 1.15rem;
-}
-
-/* Titles and body follow the supplied roles */
-.theme-wisppad .feature-card h3,
-.theme-wisppad .section-head h2 { color: var(--wp-spectre); }
-.theme-wisppad .feature-card p,
-.theme-wisppad .section-head p,
-.theme-wisppad .faq-a { color: var(--wp-body); }
-.theme-wisppad .section-head .eyebrow {
-    font-size: 1.05rem;
-    letter-spacing: .12em;
-    color: var(--wp-glow);
-}
-
-/* Screenshots and hero icon carry the glow */
-/* .theme-wisppad .shots img {
-    border-radius: 28px;
-    box-shadow: 0 0 28px color-mix(in srgb, var(--wp-glow) 20%, transparent),
-                0 16px 40px rgba(0,0,0,.5);
-} */
-.theme-wisppad .app-icon {
-    box-shadow: 0 0 60px color-mix(in srgb, var(--wp-glow) 28%, transparent),
-                0 18px 50px rgba(0,0,0,.5);
-}
-
-/* Hero subtag pill uses the glow colour */
-.theme-wisppad .subtag {
-    color: var(--wp-glow);
-    background: color-mix(in srgb, var(--wp-glow) 10%, transparent);
-    border-color: color-mix(in srgb, var(--wp-glow) 30%, transparent);
-}
-
-/* FAQ: question in-spectre, chevron in glow */
-.theme-wisppad .faq-q { color: var(--wp-spectre); }
-.theme-wisppad .faq-q .chev { color: var(--wp-glow); }
-
-/* Split feature list ticks */
-.theme-wisppad .split li { color: var(--wp-body); }
-.theme-wisppad .split li::before { color: var(--wp-spectre); }
-
-/* Primary button:-spectre fill, dark text -spectre is too light for white) */
-.theme-wisppad .btn-ghost {
-    background: var(--wp-spectre);
-    border-color: var(--wp-spectre);
-    color: var(--wp-night);
-    border-radius: 999px;
-    font-weight: 700;
-}
-.theme-wisppad .btn-ghost:hover {
-    background: color-mix(in srgb, var(--wp-spectre) 82%, #fff);
-    border-color: color-mix(in srgb, var(--wp-spectre) 82%, #fff);
-    color: var(--wp-night);
-    text-decoration: none;
-}
-
-/* Pricing cards match the page's other surfaces: raised, glowing edge */
-.theme-wisppad .pricing-card {
-    background: var(--wp-surface);
-    border: 1px solid var(--border);
-    box-shadow: 0 0 0 1px color-mix(in srgb, var(--wp-glow) 8%, transparent),
-                0 10px 30px rgba(0,0,0,.45);
-}
-/* Pro card: rotating gradient border only - no surrounding glow. The
-   card paints its own background over a conic gradient layer, so only
-   the 3px border shows the rotating colour. --jb-angle and
-   @keyframes jb-rotate are declared globally. */
-.theme-wisppad { --jb-spin: 7s; }
-.theme-wisppad .pricing-card--pro {
-    position: relative;
-    overflow: visible;
-    border-radius: var(--radius);
-    border: 3px solid transparent;
+/* ---------------- WISPPAD: NOTES ARE GHOSTS ----------------
+   The app's own look. A note is a glowing sheet with a domed top and Wisp's
+   scalloped hem, which dims and frays as its time runs out. Colours, curves
+   and sizes are from FadeStage.swift, NoteSheet.swift and PlaceBar.swift.
+   Text is white on the night sky and ink on a sheet. */
+body.theme-wisppad::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
     background:
-        linear-gradient(var(--wp-surface), var(--wp-surface)) padding-box,
-        conic-gradient(from var(--jb-angle),
-            var(--wp-spectre),
-            var(--wp-glow),
-            var(--wp-body),
-            var(--wp-spectre)) border-box;
-    box-shadow: 0 14px 36px rgba(0,0,0,.5);
-    animation: jb-rotate var(--jb-spin) linear infinite;
+        radial-gradient(1.5px 1.5px at 40px 60px, #fff9, #0000),
+        radial-gradient(1px 1px at 160px 210px, #fff8, #0000),
+        radial-gradient(1.5px 1.5px at 290px 120px, #fff6, #0000),
+        radial-gradient(1px 1px at 370px 330px, #fff9, #0000),
+        radial-gradient(1px 1px at 90px 380px, #fff6, #0000),
+        radial-gradient(1.5px 1.5px at 240px 440px, #fff7, #0000);
+    background-size: 420px 480px;
 }
-@media (prefers-reduced-motion: reduce) {
-    .theme-wisppad .pricing-card--pro { animation: none; }
-}
-.theme-wisppad .pricing-card .price { color: var(--wp-spectre); }
-.theme-wisppad .pricing-card .price-alt { color: var(--wp-glow); }
+.theme-wisppad :focus-visible { outline: 3px solid var(--wp-ectoplasm); outline-offset: 3px; }
+.theme-wisppad h1,
+.theme-wisppad h2 { font-weight: 700; line-height: 1.15; text-wrap: balance; }
 
-/* Feature-section video: sits in .feature-grid, whose auto-fit columns
-   are sized for cards, so it would otherwise be squeezed into one track.
-   Span the full row and cap it to a sensible width. */
-.theme-wisppad .wisp-video {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: 100%;
-    max-width: 320px;
+/* ---- Parts ---- */
+.wp-sprite { display: none; }
+/* Times, counts and sums */
+.wp-count { font-family: 'Sono', ui-monospace, monospace; font-weight: 600; }
+.wp-ico { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* A note. The hem is a repeating mask: `round` keeps to whole scallops */
+.wp-sheet {
+    --k: 1;                     /* how big the curves are: .65 on a card */
+    --top: #FFFFFF;
+    --end: #CFE8FB;
+    --ink: #1A1A24;
+    --glow: .6;
+    --hem: calc(17px * var(--k));   /* 15 of scallop, and a clear row above and below */
+    --hem-w: calc(60px * var(--k));
+    --hem-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -1 60 17' preserveAspectRatio='none'%3E%3Cpath d='M0 0H60Q30 30 0 0'/%3E%3C/svg%3E");
+    position: relative;
+    isolation: isolate;
+    padding: 28px 24px calc(var(--hem) + 20px);
+    color: var(--ink);
+    filter: drop-shadow(0 0 calc(18px * var(--k)) rgb(137 165 214 / var(--glow)));
+}
+.wp-sheet::before,
+.wp-sheet.is-last::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: calc(40px * var(--k)) calc(40px * var(--k)) 0 0;
+    background: linear-gradient(var(--top), var(--end));
+    -webkit-mask:
+        linear-gradient(#000 0 0) top / 100% calc(100% - var(--hem) + 1.5px) no-repeat,
+        var(--hem-img) 0 100% / var(--hem-w) var(--hem) round no-repeat;
+    mask:
+        linear-gradient(#000 0 0) top / 100% calc(100% - var(--hem) + 1.5px) no-repeat,
+        var(--hem-img) 0 100% / var(--hem-w) var(--hem) round no-repeat;
+}
+.wp-sheet.is-settled,
+.wp-sheet.is-fading,
+.wp-sheet.is-last { --hem: calc(30px * var(--k)); --hem-w: calc(240px * var(--k)); }
+.wp-sheet.is-settled { --top: #E0EDFB; --end: #B3D1F2; --glow: .3; --hem-img: url(../assets/wisppad/hem-1.svg); }
+.wp-sheet.is-fading  { --top: #AFC3E8; --end: #8FA8DB; --glow: 0;  --hem-img: url(../assets/wisppad/hem-2.svg); }
+.wp-sheet.is-last    { --top: #321B59; --end: #241344; --glow: 0;  --hem-img: url(../assets/wisppad/hem-3.svg); --ink: #F4F6F9; }
+/* Its red outline: a red sheet with the dark one just inside */
+.wp-sheet.is-last::before { background: var(--wp-red); }
+.wp-sheet.is-last::after { inset: 2px; }
+/* A haunt has a flat hem */
+.wp-sheet.is-haunt { --top: #FFF7FB; --end: #FBDCE9; --glow: 0; padding-bottom: 28px; }
+.wp-sheet.is-haunt::before { border-radius: 40px 40px 16px 16px; -webkit-mask: none; mask: none; }
+.wp-sheet h2,
+.wp-sheet h3 { margin: 0 0 8px; color: inherit; font-size: 1.45rem; font-weight: 700; }
+.wp-sheet p { margin: 0; }
+
+/* Wisp, up from behind whatever's under him. Every drawing is 1024 square with
+   his body in the same place: 508 wide, its top left at (256, 200) */
+.wp-peek { --w: 96px; display: block; flex: none; width: var(--w); height: calc(var(--w) * .79); }
+.wp-peek img {
+    display: block;
+    width: calc(var(--w) * 2.0157);
+    max-width: none;
     height: auto;
-    border-radius: 28px;
-    box-shadow: 0 0 28px color-mix(in srgb, var(--wp-glow) 20%, transparent),
-                0 16px 40px rgba(0,0,0,.5);
+    margin: calc(var(--w) * -.3937) 0 0 calc(var(--w) * -.5039);
+    pointer-events: none;
+}
+.wp-peek--big { --w: 124px; }
+.wp-top { display: flex; align-items: center; gap: 12px; padding-left: 20px; }
+.wp-top + * { z-index: 1; }
+/* What he says: a small corner by him */
+.wp-bubble {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    margin: 0;
+    padding: 6px 18px;
+    border-radius: 20px 20px 20px 5px;
+    background: var(--wp-surface);
+    color: var(--wp-white);
+    font-weight: 500;
+    line-height: 1.3;
+    text-wrap: balance;
+}
+.wp-pro {
+    display: inline-block;
+    padding: 2px 8px 4px;
+    border-radius: 9px 9px 4px 4px;
+    background: linear-gradient(var(--wp-white), var(--wp-blue));
+    color: var(--wp-ink);
+    font-size: .66rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    vertical-align: .25em;
 }
 
-/* Footer sits on the night background */
-.theme-wisppad .app-footer { border-top: 1px solid var(--border); }
+/* ---- Nav: the bar of places, with New beside it ---- */
+.theme-wisppad .app-nav { background: linear-gradient(var(--wp-night) 45%, #0000); backdrop-filter: none; -webkit-backdrop-filter: none; pointer-events: none; }
+.theme-wisppad .app-nav > * { pointer-events: auto; }
+.theme-wisppad .app-nav .brand { min-height: 44px; padding: 0 18px; border-radius: 22px; background: var(--wp-surface); color: var(--wp-white); font-weight: 600; }
+.wp-bar { display: flex; align-items: flex-end; gap: 10px; }
+.theme-wisppad .app-nav .nav-links { gap: 0; padding: 5px; border-radius: 30px; background: var(--wp-surface); }
+.theme-wisppad .app-nav .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 25px;
+    color: var(--wp-white);
+}
+.theme-wisppad .app-nav .nav-links a:hover,
+.theme-wisppad .app-nav .nav-links a.is-active { background: var(--wp-raised); color: var(--wp-white); }
+.wp-get {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 54px;
+    padding: 0 22px;
+    border-radius: 27px 27px 14px 14px;
+    background: var(--wp-light);
+    color: var(--wp-ink);
+    font-weight: 600;
+    box-shadow: 0 0 14px rgb(137 165 214 / .5);
+}
+.wp-get:hover { background: #fff; text-decoration: none; }
+/* On a phone it goes along the bottom, as it does in the app */
+@media (max-width: 768px) {
+    .theme-wisppad:has(.wp-bar) { padding-bottom: 96px; }
+    .wp-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 40px 16px calc(10px + env(safe-area-inset-bottom));
+        background: linear-gradient(#0000, var(--wp-night) 40px);
+    }
+    .theme-wisppad .wp-bar .nav-links { flex: 1; }
+    .theme-wisppad .wp-bar .nav-links a,
+    .wp-get { flex-direction: column; justify-content: center; gap: 3px; padding: 0 4px; font-size: .76rem; }
+    .theme-wisppad .wp-bar .nav-links a { flex: 1; min-height: 56px; }
+    .theme-wisppad .wp-bar i,
+    .theme-wisppad .wp-bar .wp-ico { width: 20px; height: 20px; font-size: 18px; line-height: 20px; text-align: center; }
+    .wp-get { width: 74px; min-height: 78px; border-radius: 37px 37px 20px 20px; font-size: .9rem; }
+}
+
+/* ---- Hero ---- */
+.theme-wisppad .app-icon { box-shadow: 0 0 60px rgb(212 240 255 / .28); }
+.wp-hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: center; text-align: left; }
+.wp-hero > * { min-width: 0; }
+.wp-lockup { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font-size: 1.5rem; font-weight: 700; color: var(--wp-white); }
+.theme-wisppad .wp-lockup .app-icon { width: 56px; height: 56px; margin: 0; border-radius: 13px; }
+.theme-wisppad .hero { padding: 56px 0 88px; overflow: visible; }
+.theme-wisppad .hero .wp-hero h1 { font-weight: 700; margin-bottom: 18px; font-size: clamp(2.5rem, 5.4vw, 4.2rem); letter-spacing: 0; line-height: 1.1; }
+.wp-hero .tagline { margin: 0 0 30px; font-size: 1.25rem; font-weight: 400; }
+.wp-hero .cta-row { justify-content: flex-start; }
+@media (max-width: 900px) {
+    .wp-hero { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+    .theme-wisppad .hero { padding-top: 28px; }
+}
+
+/* The note to practise on */
+.wp-demo { width: min(100%, 400px); margin: 0 auto; }
+.wp-demo .wp-sheet { display: flex; flex-direction: column; min-height: 340px; }
+.wp-demo .wp-peek { animation: wp-bob 3.2s ease-in-out infinite alternate; }
+@keyframes wp-bob { from { transform: translateY(3px); } to { transform: translateY(-4px); } }
+.wp-yes {
+    min-height: 32px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 16px;
+    background: var(--wp-light);
+    color: var(--wp-ink);
+    font: 600 .95rem/1 var(--font);
+    cursor: pointer;
+}
+.wp-yes:hover { background: #fff; }
+.wp-line,
+.wp-items label { font-size: 1.1rem; }
+.wp-caret { display: inline-block; width: 2.5px; height: 1.3em; margin-left: 3px; border-radius: 2px; background: var(--wp-blue); vertical-align: -.25em; animation: wp-blink 1.1s steps(1) infinite; }
+@keyframes wp-blink { 50% { opacity: 0; } }
+.wp-items label { display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer; }
+/* Ectoplasm, darkened as the app does until it reads on the sheet */
+.wp-items input { width: 23px; height: 23px; margin: 0; flex: none; appearance: none; border: 2px solid #1a1a24cc; border-radius: 50%; cursor: pointer; }
+.wp-items input:checked { border-color: #177A48; background: #177A48 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 12.6l3.7 3.7 7.3-8'/%3E%3C/svg%3E") center / 100%; }
+.wp-items input:checked + span { text-decoration: line-through; opacity: .8; }
+.wp-items input:focus-visible { outline-color: var(--wp-surface); }
+.wp-sheet .wp-hint { margin-top: auto; padding-top: 24px; font-size: .95rem; opacity: .8; }
+/* Let go: it drifts apart and away */
+.wp-demo[data-step="gone"] .wp-sheet { visibility: hidden; opacity: 0; transform: translateY(-46px) scale(1.05); filter: blur(22px); transition: opacity 1.1s ease-in, transform 1.2s ease-in, filter 1.1s ease-in, visibility 0s 1.2s; }
+
+/* ---- Section heads ---- */
+.theme-wisppad .section-head h2 { font-weight: 700; }
+.theme-wisppad .section-head p { font-weight: 400; text-wrap: balance; }
+
+/* ---- Fading: lower is sooner, as in Your Night ---- */
+.wp-card { --k: .65; display: flex; flex-direction: column; min-height: 168px; padding: 18px 18px calc(var(--hem) + 12px); }
+.wp-card h3 { margin: 0 0 2px; font-size: 1.1rem; }
+.wp-card p { font-size: .95rem; line-height: 1.4; }
+.wp-card .wp-count { margin-top: auto; }
+.wp-fades { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
+.wp-fades li > p { margin: 14px 4px 0; color: var(--text-dim); font-size: .98rem; }
+.wp-fades .wp-sheet { animation: wp-bob 2.6s ease-in-out infinite alternate; }
+@media (min-width: 901px) {
+    .wp-fades li:nth-child(2) { margin-top: 28px; }
+    .wp-fades li:nth-child(3) { margin-top: 56px; }
+    .wp-fades li:nth-child(4) { margin-top: 84px; }
+}
+.wp-fades li:nth-child(2) .wp-sheet { rotate: 1.5deg; animation-duration: 3.3s; }
+.wp-fades li:nth-child(3) .wp-sheet { rotate: -1.5deg; animation-duration: 3s; }
+.wp-fades li:nth-child(4) .wp-sheet { rotate: 1deg; animation-duration: 1.6s; }
+@media (max-width: 900px) { .wp-fades { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 16px; } }
+
+/* ---- Let go, haunt or scrunch ---- */
+.wp-ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.wp-ways > div { display: flex; flex-direction: column; }
+.wp-ways .wp-top + * { flex: 1; }
+.wp-ways h3 { display: flex; align-items: center; gap: 10px; }
+.wp-ball { position: relative; padding: 28px 24px 84px; border-radius: 28px; background: #26154a; overflow: hidden; }
+.wp-ball h3 { margin: 0 0 8px; color: var(--wp-white); font-size: 1.45rem; font-weight: 700; }
+.wp-ball p { margin: 0; }
+.wp-ball > img { position: absolute; right: 18px; bottom: -14px; width: 92px; height: auto; }
+@media (max-width: 900px) { .wp-ways { grid-template-columns: minmax(0, 440px); justify-content: center; } }
+
+/* ---- Kinds of note: buttons shaped like the ones New fans out ---- */
+.wp-picker { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 56px; align-items: center; }
+.wp-kinds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.wp-kind {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 98px;
+    padding: 8px 4px;
+    border: 0;
+    border-radius: 44px 44px 24px 24px;
+    background: var(--wp-raised);
+    color: var(--wp-white);
+    font: 600 .95rem/1.2 var(--font);
+    cursor: pointer;
+    transition: background .15s, transform .15s;
+}
+.wp-kind i { font-size: 1.35rem; }
+.wp-kind:hover { transform: translateY(-3px); }
+.wp-kind[aria-pressed="true"] { background: var(--wp-light); color: var(--wp-ink); box-shadow: 0 0 16px rgb(137 165 214 / .6); }
+.wp-kind .wp-pro { position: absolute; top: -6px; right: -2px; }
+.wp-made .wp-sheet { min-height: 290px; }
+.wp-made h3 { font-size: 1.1rem; font-weight: 500; text-decoration: none; }
+.wp-key { font-weight: 700; white-space: nowrap; }
+.wp-about { min-height: 3lh; margin: 18px 4px 0; }   /* the longest caption, so switching kinds doesn't move the page */
+.wp-made ul, .wp-made ol { margin: 0; padding: 0; list-style: none; }
+.wp-ticks li { display: flex; align-items: center; gap: 12px; min-height: 40px; }
+.wp-ticks li::before { content: ""; width: 21px; height: 21px; flex: none; border: 2px solid #1a1a24cc; border-radius: 50%; }
+.wp-ticks .is-done { text-decoration: line-through; color: #1a1a24cc; }
+.wp-ticks .is-done::before { border-color: #177A48; background: #177A48 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 12.6l3.7 3.7 7.3-8'/%3E%3C/svg%3E") center / 100%; }
+.wp-made .wp-steps { padding-left: 1.6em; list-style: decimal; line-height: 2.1; }
+.wp-made .wp-steps ol { padding-left: 1.6em; list-style: lower-alpha; }
+.wp-sums { line-height: 2; }
+.wp-sums var { color: #A8202F; font-style: normal; }
+.wp-sums b { color: #17693F; font-weight: 600; }
+.wp-code { margin: 0; overflow-x: auto; font: 500 .9rem/1.9 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.wp-code i { color: #4d5468; }
+.wp-code b { color: #8A1F86; font-weight: 600; }
+.wp-code q { color: #17693F; quotes: none; }
+.wp-wave { display: flex; align-items: center; gap: 5px; height: 76px; margin: 6px 0 16px; padding: 12px 18px; border-radius: 18px; background: var(--wp-surface); }
+.wp-wave span { flex: 1; border-radius: 3px; background: var(--wp-light); }
+.wp-links li { margin-top: 10px; padding: 11px 16px; border-radius: 14px; background: #fff; }
+.wp-links li::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 10px; border-radius: 50%; background: #2C5FA8; }
+.wp-links .is-read { opacity: .75; }
+.wp-links .is-read::before { background: none; box-shadow: inset 0 0 0 2px #1a1a24cc; }
+.wp-photo { display: block; width: 100%; height: 150px; margin: 4px 0 12px; border-radius: 16px; object-fit: cover; }
+.wp-ring { display: grid; place-items: center; width: 158px; height: 158px; margin: 12px auto 0; border: 9px solid var(--wp-surface); border-radius: 50%; font-size: 1.9rem; }
+.wp-sheet .wp-tally { margin-top: 18px; font-size: 6rem; line-height: 1.2; text-align: center; }
+.wp-doodle { display: block; width: 100%; margin-top: 12px; fill: none; stroke: var(--wp-surface); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 900px) { .wp-picker { grid-template-columns: minmax(0, 480px); justify-content: center; gap: 40px; } }
+@media (max-width: 480px) { .wp-kinds { gap: 12px 8px; } .wp-kind { min-height: 82px; font-size: .84rem; } }
+
+/* ---- Screenshots: straight off the phone, so the frame's drawn here ---- */
+.theme-wisppad .gallery-item img,
+.wp-phone { border-radius: 15.5% / 7.13%; box-shadow: 0 0 0 5px #0A0618, 0 0 0 7px var(--wp-raised); }
+.theme-wisppad .gallery-track { gap: 34px; padding: 10px 9px 18px; scroll-padding-inline: 9px; }
+.theme-wisppad .gallery-caption { margin-top: 20px; }
+.theme-wisppad .gallery-btn { border: 0; background: var(--wp-raised); color: var(--wp-white); }
+
+/* ---- Your night ---- */
+.wp-night { display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: 72px; align-items: center; }
+.wp-phone { display: block; width: 100%; height: auto; box-shadow: 0 0 0 5px #0A0618, 0 0 0 7px var(--wp-raised), 0 0 90px rgb(95 234 168 / .16); }
+.wp-night h2 { margin: 0 0 14px; color: var(--heading); font-size: clamp(1.9rem, 4vw, 2.8rem); }
+.wp-night > div > p { margin: 0 0 32px; font-size: 1.1rem; color: var(--text-dim); }
+.wp-extras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 32px; margin: 0; padding: 0; list-style: none; }
+.wp-extras li { display: flex; gap: 14px; }
+.wp-extras i { display: grid; place-items: center; flex: none; width: 42px; height: 42px; border-radius: 20px 20px 11px 11px; background: var(--wp-raised); color: var(--wp-light); }
+.wp-extras h3 { margin: 0 0 2px; color: var(--heading); font-size: 1.08rem; }
+.wp-extras p { margin: 0; color: var(--text-dim); font-size: .98rem; line-height: 1.5; }
+@media (max-width: 900px) { .wp-night { grid-template-columns: minmax(0, 1fr); gap: 48px; } .wp-phone { max-width: 280px; margin: 0 auto; } }
+@media (max-width: 560px) { .wp-extras { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---- Buttons: domed like the app's big ones ---- */
+.theme-wisppad .btn-ghost { border: 0; border-radius: 24px 24px 13px 13px; background: var(--wp-raised); color: var(--wp-white); font-weight: 600; }
+.theme-wisppad .btn-ghost:hover { background: #5d3c99; color: var(--wp-white); }
+
+/* ---- Pricing: Pro is the bright sheet ---- */
+.theme-wisppad .pricing-card { background: var(--wp-surface); border: 0; border-radius: 40px 40px 24px 24px; box-shadow: none; padding: 32px 30px; }
+.theme-wisppad .pricing-card h3 { color: inherit; }
+.theme-wisppad .pricing-card .price { color: inherit; }
+.theme-wisppad .pricing-card.wp-sheet { padding-bottom: 48px; background: none; }
+.theme-wisppad .pricing-card.wp-sheet :is(li, .price-alt, .price span) { color: var(--ink); }
+.theme-wisppad .pricing-card.wp-sheet li::before { color: #177A48; }
+.theme-wisppad .pricing-card.wp-sheet .wp-pro { background: var(--wp-surface); color: var(--wp-white); }
+
+/* ---- FAQ ---- */
+.theme-wisppad .faq-item { border: 0; border-radius: 24px 24px 14px 14px; background: var(--wp-surface); }
+.theme-wisppad .faq-q { font-weight: 600; }
+.theme-wisppad .faq-q:focus-visible { outline-offset: -4px; border-radius: 24px 24px 14px 14px; }
+.theme-wisppad .faq-a { font-weight: 400; }
+.theme-wisppad .policy .policy-glance i { background: var(--wp-raised); color: var(--wp-light); }
+
+/* ---- Footer: the ground under Your Night ---- */
+.wp-ground { display: flex; align-items: flex-end; justify-content: center; gap: 30px; margin: 14px 0 30px; color: #FBDCE9; }
+.wp-ground .wp-peek { height: calc(var(--w) * 1.2); }
+.wp-ground > svg { width: 54px; height: 54px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .wp-demo .wp-peek, .wp-fades .wp-sheet, .wp-caret { animation: none; }
+    .wp-demo[data-step="gone"] .wp-sheet { transform: none; filter: none; transition: none; }
+}
 
 /* ---------------- MOTIF: STICKER SCRAPBOOK UI ----------------
    The app's own look, from MotifTheme.swift: outlined cards with a hard
