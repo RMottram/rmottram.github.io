@@ -5,12 +5,11 @@ site root**, matching `umbriel.html`, so it gets a clean URL:
 
 ```
 index.html      →   ryanmottram.github.io/          (portfolio home)
-apps.html       →   ryanmottram.github.io/apps.html (apps directory)
 umbriel.html    →   ryanmottram.github.io/umbriel.html
 juicebox.html   →   ryanmottram.github.io/juicebox.html
 ```
 
-All app pages share:
+The home page has its own `css/home.css` and `scripts/home.js`. All app pages share:
 
 - `css/app.css`    — the modern dark (Monokai) landing styling
 - `scripts/app.js` — FAQ accordion, scroll animations, footer year
@@ -47,7 +46,8 @@ Because the pages sit at the root, all paths are root-relative — `css/app.css`
 
 3. **Add the images** to `/assets`.
 
-4. **List it** on the apps index: add a `.app-card` block in `apps.html`.
+4. **List it** on the home page: in `index.html`, copy an app's `.panel` and the
+   `.details` under it, then give it a colour at the top of `css/home.css`.
 
 ## Theming
 

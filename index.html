@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ryan Mottram - Portfolio</title>
-    <meta name="description" content="Ryan Mottram - Computer Science by Research postgraduate. Apps, projects and things I build.">
+    <meta name="description" content="Ryan Mottram is a data analyst and iOS developer from Norfolk, and the maker of JuiceBox, Wisppad and Motif.">
 
     <link rel="canonical" href="https://rmottram.github.io/">
 
@@ -12,26 +12,27 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rmottram.github.io/">
     <meta property="og:title" content="Ryan Mottram - Portfolio">
-    <meta property="og:description" content="Ryan Mottram - Computer Science by Research postgraduate. Apps, projects and things I build.">
-    <meta property="og:image" content="https://rmottram.github.io/assets/og/site-og.jpg">
+    <meta property="og:description" content="Ryan Mottram is a data analyst and iOS developer from Norfolk, and the maker of JuiceBox, Wisppad and Motif.">
+    <meta property="og:image" content="https://rmottram.github.io/assets/og/home-og.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Ryan Mottram - Portfolio">
+    <meta property="og:image:alt" content="Ryan Mottram, data analyst and iOS developer">
     <meta property="og:site_name" content="Ryan Mottram">
     <meta property="og:locale" content="en_GB">
 
     <!-- Twitter / X card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Ryan Mottram - Portfolio">
-    <meta name="twitter:description" content="Ryan Mottram - Computer Science by Research postgraduate. Apps, projects and things I build.">
-    <meta name="twitter:image" content="https://rmottram.github.io/assets/og/site-og.jpg">
+    <meta name="twitter:description" content="Ryan Mottram is a data analyst and iOS developer from Norfolk, and the maker of JuiceBox, Wisppad and Motif.">
+    <meta name="twitter:image" content="https://rmottram.github.io/assets/og/home-og.jpg">
+
+    <meta name="theme-color" content="#bba8ff">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/cd101d4302.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
-    <link rel="stylesheet" href="./css/app.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/home.css?v=20261228">
+    <script>document.documentElement.classList.add('js');</script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,8 +40,8 @@
   "name": "Ryan Mottram",
   "url": "https://rmottram.github.io/",
   "image": "https://rmottram.github.io/assets/me-md.jpg",
-  "jobTitle": "Computer Science by Research postgraduate",
-  "description": "Computer Science by Research postgraduate. Apps, projects and things I build.",
+  "jobTitle": "Data Analyst",
+  "description": "Data analyst and iOS developer from Norfolk, and the maker of JuiceBox, Wisppad and Motif.",
   "sameAs": [
     "https://github.com/RMottram",
     "https://apps.apple.com/developer/id6773839547"
@@ -88,399 +89,371 @@
     </script>
 </head>
 
-<body class="app-page theme-home" id="top">
-
-    <!-- ---------------- NAV ---------------- -->
-    <nav class="app-nav">
-        <a class="brand" href="#top"><span>Ryan Mottram</span></a>
-        <div class="nav-links">
-            <a href="#about-me">About</a>
-            <a href="#my-portfolio">Portfolio</a>
-            <a href="./apps.html">Apps</a>
-            <a href="#contact-me">Contact</a>
-        </div>
-    </nav>
+<body class="day" id="top">
+    <!-- Carry on in After work if it was chosen earlier in this visit, before first paint -->
+    <script>
+        try {
+            if (sessionStorage.getItem('home-mode') === 'eve') document.body.className = 'eve';
+        } catch (e) { /* private mode: open on At work */ }
+    </script>
 
     <!-- ---------------- HERO ---------------- -->
     <header class="hero">
-        <!-- <div class="subtag" data-aos="fade-up">Machine Learning · Software Engineering · Indie Developer</div> -->
-        <h1 data-aos="fade-up" data-aos-delay="60">Ryan Mottram</h1>
-        <p class="tagline" data-aos="fade-up" data-aos-delay="120">
-            A hardworking and enthusiastic developer with a main area of interest and knowledge in machine learning and software engineering.
-        </p>
-        <div class="cta-row" data-aos="fade-up" data-aos-delay="180">
-            <a class="btn-ghost" href="./apps.html"><i class="fas fa-mobile-screen-button"></i> View my apps</a>
-            <a class="btn-ghost" href="#contact-me"><i class="fas fa-at"></i> Get in touch</a>
+        <div class="hero-art">
+            <!-- After work: a wall of app screens. Hidden until home.js needs it, so it costs nothing At work. -->
+            <div class="wall hero-wall" aria-hidden="true" hidden>
+                <div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/list.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-charts.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone motif"><img src="./assets/home/motif-niches.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/timer.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-sessions.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                </div>
+                <div>
+                    <div class="phone motif"><img src="./assets/home/motif-sticker.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/maths.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-stats.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone motif"><img src="./assets/home/motif-preview.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/your-night.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                </div>
+                <div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-costs.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone motif"><img src="./assets/home/motif-tap.webp" alt="" width="454" height="912" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/last-hour.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-prediction.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone motif"><img src="./assets/home/motif-brand.webp" alt="" width="454" height="900" loading="lazy" decoding="async"></div>
+                </div>
+                <div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/your-night.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-sessions.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone motif"><img src="./assets/home/motif-shoot.webp" alt="" width="454" height="882" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/haunts.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-live.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                </div>
+                <div>
+                    <div class="phone motif"><img src="./assets/home/motif-brand.webp" alt="" width="454" height="900" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-prediction.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/list.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone motif"><img src="./assets/home/motif-tap.webp" alt="" width="454" height="912" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-charts.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                </div>
+                <div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-live.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/scrunched.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                    <div class="phone motif"><img src="./assets/home/motif-sticker.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                    <div class="phone juicebox"><img src="./assets/home/juicebox-stats.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                    <div class="phone wisppad"><img src="./assets/wisppad/screens/last-hour.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                </div>
+            </div>
+            <div class="shade shade-side"></div>
+            <div class="disc sun"></div>
+            <div class="disc moon"></div>
+            <div class="shade shade-foot"></div>
+            <h1 aria-label="Ryan Mottram"><span class="name-first">Ryan</span> <span class="name-last">Mottram</span></h1>
+            <nav class="home-nav">
+                <a href="#about-me">About</a>
+                <a href="#apps">Apps</a>
+                <a href="#contact-me">Contact</a>
+            </nav>
+        </div>
+        <div class="hero-intro">
+            <p class="only-day">By day I'm a data analyst at BT, and I'm learning machine learning on AWS.</p>
+            <p class="only-eve">After work I design and build iOS apps. So far that's <a href="#apps" data-app="juicebox">JuiceBox</a>, <a href="#apps" data-app="wisppad">Wisppad</a> and <a href="#apps" data-app="motif">Motif</a>.</p>
+            <div class="mode-switch" role="group" aria-label="Show my day job or what I make after work">
+                <button type="button" data-mode="day" aria-pressed="true">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6 16 16M4 16l1.4-1.4M14.6 5.4 16 4"/></svg>
+                    At work
+                </button>
+                <button type="button" data-mode="eve" aria-pressed="false">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.8 12A7.3 7.3 0 0 1 8 3.2 7.3 7.3 0 1 0 16.8 12Z"/></svg>
+                    After work
+                </button>
+            </div>
         </div>
     </header>
 
+    <main>
     <!-- ---------------- ABOUT ---------------- -->
-    <section class="section" id="about-me">
-        <div class="app-wrap">
-            <div class="section-head" data-aos="fade-up">
-                <div class="eyebrow">About</div>
-            </div>
-            <div class="split about-split">
-                <!-- Square width/height to match the CSS aspect-ratio: 1 circle.
-                     The file is 750x800, but intrinsic attributes override the
-                     stylesheet's ratio and stretched the photo into a rectangle. -->
-                <img class="about-photo" src="./assets/me-md.jpg" alt="Ryan Mottram" data-aos="fade-right" width="300" height="300" fetchpriority="high" decoding="async">
-                <div data-aos="fade-left">
-                    <p class="lead">I'm a Machine Learning and Software Engineering enthusiast from Bradwell, Norfolk, with programming,
-                        algorithmic and problem-solving skills across data science, machine learning and software development.
-                        I'm always eager to expand my knowledge and take on new challenges in technology.</p>
-                    <p class="lead">I currently work as a Data Analyst at BT (Adastral Park), where I own the automated procedures
-                        that calculate KPIs and help maintain the Python ETL pipelines behind BT &amp; EE device registration.
-                        Pulling data from GCP, transforming it, and loading it into BigQuery for dashboards and reports.
-                        Alongside this I'm building my AI and machine learning skills on AWS, working hands on with SageMaker,
-                        Amazon Q Developer and Lambda.</p>
-                    <p class="lead">Outside of work I build my own iOS apps and I always have a backlog of Lego sets where I usually build one every two months.</p>
-                </div>
-            </div>
-
-            <div class="about-extra">
-                <div class="facts-grid">
-                    <div class="spec" data-aos="fade-up">
-                        <h4>Currently</h4>
-                        <ul>
-                            <li>Data Analyst at BT, Adastral Park</li>
-                            <li>September 2022 - present</li>
-                            <li>Python ETL · BigQuery · GCP</li>
-                            <li>Upskilling in AWS AI services</li>
-                        </ul>
-                    </div>
-                    <div class="spec" data-aos="fade-up" data-aos-delay="80">
-                        <h4>Education</h4>
-                        <ul>
-                            <li>MRes Machine Learning (Pass)</li>
-                            <li>BSc (Hons) Computer Science (2:1)</li>
-                            <li>University of Lincoln, UK</li>
-                            <li>Research: ML/DL intrusion detection, 95 - 99% accuracy</li>
-                        </ul>
-                    </div>
-                    <div class="spec" data-aos="fade-up" data-aos-delay="160">
-                        <h4>Certifications</h4>
-                        <ul>
-                            <li>Microsoft Azure AI Fundamentals</li>
-                            <li>MTA Database Administration Fundamentals</li>
-                            <li>NLP with Python for ML - Essential Training</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="tag-list" data-aos="fade-up">
-                    <span class="tag">Python</span>
-                    <span class="tag">Swift</span>
-                    <span class="tag">C#</span>
-                    <span class="tag">SQL</span>
-                    <span class="tag">TensorFlow</span>
-                    <span class="tag">Keras</span>
-                    <span class="tag">scikit-learn</span>
-                    <span class="tag">Pandas</span>
-                    <span class="tag">OpenCV</span>
-                    <span class="tag">SwiftUI</span>
-                    <span class="tag">Django</span>
-                    <span class="tag">FastAPI</span>
-                    <span class="tag">MySQL</span>
-                    <span class="tag">AWS</span>
-                    <span class="tag">GCP</span>
-                    <span class="tag">Git · CI/CD</span>
-                </div>
-            </div>
-        </div>
+    <section class="about wrap" id="about-me">
+        <img src="./assets/home/me.webp" alt="Ryan Mottram" width="480" height="512" decoding="async">
+        <p>I live in Bradwell, Norfolk. My main interests are machine learning and software engineering, and I build a Lego set about every two months.</p>
     </section>
 
-    <!-- ---------------- PORTFOLIO ---------------- -->
-    <section class="section" id="my-portfolio">
-        <div class="app-wrap">
-            <div class="section-head" data-aos="fade-up">
-                <div class="eyebrow">Portfolio</div>
-                <h2>Things I've built</h2>
-                <p>A few of the projects I've worked on, take a look and make your own opinion.</p>
+    <!-- ---------------- THE DAY JOB (At work) ---------------- -->
+    <div class="only-day">
+        <section class="job wrap">
+            <h2 class="big">Data Analyst at BT, Adastral Park</h2>
+            <p>I've been here since September 2022. I own the automated procedures that calculate KPIs, and help maintain the Python ETL pipelines behind BT and EE device registration. This is the trip the data takes.</p>
+        </section>
+        <ol class="pipeline">
+            <li><h3 class="big">GCP</h3><p>Pull the raw registration data.</p></li>
+            <li><h3 class="big">Python</h3><p>Transform it into something useful.</p></li>
+            <li><h3 class="big">BigQuery</h3><p>Load it where people can query it.</p></li>
+            <li><h3 class="big">Reports</h3><p>Feed the KPIs, dashboards and reports.</p></li>
+        </ol>
+        <section class="background wrap">
+            <div>
+                <h3>Learning now</h3>
+                <p>AI and machine learning on AWS, working hands on with SageMaker, Amazon Q Developer and Lambda</p>
             </div>
+            <div>
+                <h3>University of Lincoln</h3>
+                <p>MRes Machine Learning (Pass)<br>BSc (Hons) Computer Science (2:1)<br>Research in intrusion detection, with 95 to 99% accuracy</p>
+            </div>
+            <div>
+                <h3>Certifications</h3>
+                <p>Azure AI Fundamentals<br>MTA Database Administration Fundamentals<br>NLP with Python for ML</p>
+            </div>
+            <div>
+                <h3>Tools</h3>
+                <p>Python, SQL, MySQL, TensorFlow, Keras, scikit-learn, Pandas, OpenCV, Django, FastAPI, C#, Git, CI/CD</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- ---------------- APPS ---------------- -->
+    <section class="apps" id="apps">
+        <div class="apps-head wrap">
+            <h2 class="big only-day">I make these after work</h2>
+            <h2 class="big only-eve">Three apps, three worlds</h2>
+            <p>I like to specialise in apps that don't need an account. There's nothing to sign up for and no personal information to hand over. Just download one and start using it.</p>
+        </div>
+
+        <!-- To add an app, copy a panel and the details under it, then give it a colour in home.css -->
+        <div class="panels">
 
             <!-- JuiceBox -->
-            <div class="project">
-                <div class="split">
-                    <div class="shots shots--carousel" data-aos="fade-right">
-                        <img src="./assets/juicebox/sessions.webp" alt="JuiceBox Sessions View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/stats.webp" alt="JuiceBox Stats View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/charts.webp" alt="JuiceBox Charts View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/juicelog.webp" alt="JuiceBox JuiceLog View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/import.webp" alt="JuiceBox Import View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/csv.webp" alt="JuiceBox CSV Mapping View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/json.webp" alt="JuiceBox JSON Mapping View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/prediction.webp" alt="JuiceBox Prediction View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/widgets.webp" alt="JuiceBox Widgets View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/watch-driveway.webp" alt="JuiceBox on Apple Watch" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/live-activity.webp" alt="JuiceBox Live Activity on the Lock Screen" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/running-costs.webp" alt="JuiceBox Running Costs View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/fuel-savings.webp" alt="JuiceBox Fuel Savings View" width="392" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/juicebox/reimbursement.webp" alt="JuiceBox Reimbursement Report View" width="392" height="800" loading="lazy" decoding="async">
-                    </div>
-                    <div data-aos="fade-left">
-                        <h3 class="project-title-lg">JuiceBox</h3>
-                        <p class="project-lead">My most ambitious side project, built after buying my first EV and wanting to track running costs properly.
-                            What started as a personal tool grew into a published App Store app with nearly 200 downloads and paying subscribers.
-                            Version 1.3, out now, adds Live Activities, peak and off-peak tariffs, solar and home battery costing, running cost
-                            reminders and employer reimbursement reports, alongside on-device machine learning predictions and an Apple Watch app.</p>
-                        <div class="spec-stack">
-                            <div class="spec">
-                                <h4>Technologies</h4>
-                                <ul class="tag-list tag-list--start">
-                                    <li class="tag">Xcode</li>
-                                    <li class="tag">SwiftUI</li>
-                                    <li class="tag">SwiftData</li>
-                                    <li class="tag">Core ML</li>
-                                    <li class="tag">CloudKit</li>
-                                    <li class="tag">RevenueCat</li>
-                                    <li class="tag">FeaturePulse</li>
-                                    <li class="tag">PostHog</li>
-                                </ul>
-                            </div>
-                            <div class="spec">
-                                <h4>Features</h4>
-                                <ul class="feature-tiles">
-                                    <li><i class="fas fa-calculator" aria-hidden="true"></i>Charge time &amp; cost tools</li>
-                                    <li><i class="fas fa-chart-line" aria-hidden="true"></i>Usage &amp; cost charts</li>
-                                    <li><i class="fas fa-battery-three-quarters" aria-hidden="true"></i>Battery health estimates</li>
-                                    <li><i class="fas fa-clock" aria-hidden="true"></i>Apple Watch app</li>
-                                    <li><i class="fas fa-cloud" aria-hidden="true"></i>iCloud sync &amp; backup</li>
-                                    <li><i class="fas fa-adjust" aria-hidden="true"></i>Light &amp; dark themes</li>
-                                    <li><i class="fas fa-bullhorn" aria-hidden="true"></i>Live in-app news</li>
-                                    <li><i class="fas fa-bolt" aria-hidden="true"></i>Live Activities <span class="ver">1.3</span></li>
-                                    <li><i class="fas fa-moon" aria-hidden="true"></i>Peak &amp; off-peak tariffs <span class="ver">1.3</span></li>
-                                    <li><i class="fas fa-solar-panel" aria-hidden="true"></i>Solar &amp; home battery <span class="ver">1.3</span></li>
-                                    <li><i class="fas fa-receipt" aria-hidden="true"></i>Running costs <span class="ver">1.3</span></li>
-                                    <li><i class="fas fa-file-invoice" aria-hidden="true"></i>Reimbursement reports <span class="ver">1.3</span></li>
-                                    <li><i class="fas fa-gas-pump" aria-hidden="true"></i>Fuel savings <span class="ver">1.3</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="project-cta">
-                            <a class="store-badge" href="https://apps.apple.com/app/id6773839547" target="_blank" rel="noopener"><img src="./assets/app-store.svg" alt="Download on the App Store"></a>
-                            <a class="btn-ghost" href="./juicebox.html"><i class="fas fa-info-circle"></i> App page</a>
+            <section class="panel juicebox open" data-app="juicebox">
+                <div class="panel-in">
+                    <h3><button class="panel-name" type="button" aria-expanded="true" aria-controls="juicebox-details">JuiceBox</button></h3>
+                    <div class="panel-text">
+                        <p>I bought an electric car and wanted to know what it cost to run, so I built the answer. It has nearly 200 downloads and paying subscribers.</p>
+                        <div class="panel-links">
+                            <a class="pill" href="./juicebox.html">See JuiceBox</a>
+                            <a href="https://apps.apple.com/app/id6773839547">App Store</a>
                         </div>
                     </div>
+                    <div class="panel-screens" aria-hidden="true">
+                        <div class="wall panel-wall">
+                            <div>
+                                <div class="phone"><img src="./assets/home/juicebox-costs.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/juicebox-sessions.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/juicebox-stats.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <div class="phone"><img src="./assets/home/juicebox-live.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/juicebox-prediction.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/juicebox-charts.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <div class="phone"><img src="./assets/home/juicebox-charts.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/juicebox-stats.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/juicebox-sessions.webp" alt="" width="520" height="1130" loading="lazy" decoding="async"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <img class="panel-pal" src="./assets/juicebox/watt/watt.webp" alt="" width="240" height="240" loading="lazy" decoding="async">
+                </div>
+            </section>
+            <div class="details juicebox" id="juicebox-details">
+                <div>
+                    <h4>What it is</h4>
+                    <p class="what">A charging log for electric cars. It keeps every charge in one place, whether you plugged in at home, at work or on a public network, and works out what each one really cost. Servicing, MOT, tax and insurance go in too, so you can see what the whole car costs to run.</p>
+                    <p class="runs">For iPhone and Apple Watch. No account needed. Free, with an optional Pro subscription.</p>
+                </div>
+                <div>
+                    <h4>How it works</h4>
+                    <ol>
+                        <li><strong>Plug in</strong>Let the car charge. There's no need to open the app yet.</li>
+                        <li><strong>Log it</strong>Add the energy or the battery % and your rate. It takes a few seconds.</li>
+                        <li><strong>Let it do the maths</strong>You get the cost per charge and per mile, allowing for off-peak rates, solar and charging losses.</li>
+                        <li><strong>See what's coming</strong>It predicts your next charge, and reminds you before the bills are due.</li>
+                    </ol>
+                </div>
+                <div>
+                    <h4>How it's made</h4>
+                    <dl>
+                        <div><dt>SwiftUI and SwiftData</dt><dd>The app itself, and a charging history that stays on your phone.</dd></div>
+                        <div><dt>Core ML</dt><dd>Predicts when you'll next charge and what it should cost, on the device.</dd></div>
+                        <div><dt>CloudKit</dt><dd>Syncs through your own private iCloud.</dd></div>
+                        <div><dt>RevenueCat</dt><dd>Looks after the Pro subscription.</dd></div>
+                        <div><dt>FeaturePulse and PostHog</dt><dd>Let people vote for features, and show me what gets used.</dd></div>
+                    </dl>
                 </div>
             </div>
 
             <!-- Wisppad -->
-            <div class="project">
-                <div class="split">
-                    <div class="shots shots--carousel" data-aos="fade-right">
-                        <img src="./assets/wisppad/maths.webp" alt="Wisppad maths Note" width="387" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/checklist.webp" alt="Wisppad Checklist Note" width="387" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/numberlist.webp" alt="Wisppad Numberlist Note" width="387" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/scan.webp" alt="Wisppad Scanner" width="387" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/scanned.webp" alt="Wisppad Scanned Note" width="387" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/scrunched.webp" alt="Wisppad Scrunched Notes" width="386" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/voice.webp" alt="Wisppad Voice Note" width="387" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/conversion.webp" alt="Wisppad Conversions" width="386" height="800" loading="lazy" decoding="async">
-                        <img src="./assets/wisppad/code.webp" alt="Wisppad Code Snippet Note" width="387" height="800" loading="lazy" decoding="async">
-                    </div>
-                    <div data-aos="fade-left">
-                        <h3 class="project-title-lg">Wisppad</h3>
-                        <p class="project-lead">A notes app built around the idea of impermanence. Notes automatically delete after a set time,
-                            keeping things from accumulating. Inspired by my own habit of piling up forgotten notes while building JuiceBox.
-                            Wisppad supports a range of note types including maths, code snippets, checklists, voice, handwriting, and camera OCR.
-                            Notes that are approaching deletion visibly fade out before wisping away. Users can pin notes indefinitely by pinching them, 
-                            though Wisp, your in-app companion, won't be pleased about it.</p>
-                        <div class="spec-stack">
-                            <div class="spec">
-                                <h4>Technologies</h4>
-                                <ul class="tag-list tag-list--start">
-                                    <li class="tag">Xcode</li>
-                                    <li class="tag">SwiftUI</li>
-                                    <li class="tag">SwiftData</li>
-                                    <li class="tag">PencilKit</li>
-                                    <li class="tag">CloudKit</li>
-                                    <li class="tag">RevenueCat</li>
-                                    <li class="tag">PostHog</li>
-                                </ul>
-                            </div>
-                            <div class="spec">
-                                <h4>Features</h4>
-                                <ul class="feature-tiles">
-                                    <li><i class="fas fa-hand-pointer" aria-hidden="true"></i>Pinch &amp; swipe gestures</li>
-                                    <li><i class="fas fa-hashtag" aria-hidden="true"></i>Keyword note types</li>
-                                    <li><i class="fas fa-hourglass-half" aria-hidden="true"></i>Per-note timers</li>
-                                    <li><i class="fas fa-square-root-alt" aria-hidden="true"></i>Smart maths &amp; conversions</li>
-                                    <li><i class="fas fa-bullhorn" aria-hidden="true"></i>Live in-app news</li>
-                                    <li><i class="fas fa-cloud" aria-hidden="true"></i>iCloud sync</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="project-cta">
-                            <a class="store-badge" href="https://apps.apple.com/app/id6795243884" target="_blank" rel="noopener"><img src="./assets/app-store.svg" alt="Download on the App Store"></a>
-                            <a class="btn-ghost" href="./wisppad.html"><i class="fas fa-info-circle"></i> App page</a>
+            <section class="panel wisppad" data-app="wisppad">
+                <div class="panel-in">
+                    <h3><button class="panel-name" type="button" aria-expanded="false" aria-controls="wisppad-details">Wisppad</button></h3>
+                    <div class="panel-text">
+                        <p>I kept piling up notes I'd forgotten about, so these ones delete themselves. Wisp, the ghost who looks after them, is happiest when you let go.</p>
+                        <div class="panel-links">
+                            <a class="pill" href="./wisppad.html">See Wisppad</a>
+                            <a href="https://apps.apple.com/app/id6795243884">App Store</a>
                         </div>
                     </div>
+                    <div class="panel-screens" aria-hidden="true">
+                        <div class="wall panel-wall">
+                            <div>
+                                <div class="phone"><img src="./assets/wisppad/screens/haunts.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/wisppad/screens/your-night.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/wisppad/screens/scrunched.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <div class="phone"><img src="./assets/wisppad/screens/timer.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/wisppad/screens/list.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/wisppad/screens/last-hour.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <div class="phone"><img src="./assets/wisppad/screens/last-hour.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/wisppad/screens/scrunched.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/wisppad/screens/your-night.webp" alt="" width="603" height="1311" loading="lazy" decoding="async"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <img class="panel-pal" src="./assets/wisppad/wisp/looking.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+                </div>
+            </section>
+            <div class="details wisppad" id="wisppad-details">
+                <div>
+                    <h4>What it is</h4>
+                    <p class="what">A notes app for things you only need for a while. A note lasts a day unless you choose otherwise, from an hour to a week, and you can see it fading as its time runs out. There are twelve kinds, from lists and maths to voice, code and scans.</p>
+                    <p class="runs">For iPhone and iPad. No account needed. Free, with an optional Pro subscription.</p>
+                </div>
+                <div>
+                    <h4>How it works</h4>
+                    <ol>
+                        <li><strong>Write it down</strong>Just start typing, or pick a kind of note and Wisp gets it ready.</li>
+                        <li><strong>Use it</strong>Tick things off, run the sums or start the timer. Editing a note starts its time again.</li>
+                        <li><strong>Watch it fade</strong>The edges fray as time runs out, and Wisp nudges you before it goes.</li>
+                        <li><strong>Let go, or don't</strong>Haunt a note and it never fades. Scrunch one up and it stays safe and shut.</li>
+                    </ol>
+                </div>
+                <div>
+                    <h4>How it's made</h4>
+                    <dl>
+                        <div><dt>SwiftUI and SwiftData</dt><dd>The app itself, with your notes stored on the device.</dd></div>
+                        <div><dt>PencilKit</dt><dd>Doodles on iPad, with Apple Pencil or a finger.</dd></div>
+                        <div><dt>CloudKit</dt><dd>Syncs notes through your own private iCloud.</dd></div>
+                        <div><dt>RevenueCat</dt><dd>Looks after the Pro subscription.</dd></div>
+                        <div><dt>PostHog</dt><dd>Shows me what gets used. You can turn it off in Settings.</dd></div>
+                    </dl>
                 </div>
             </div>
 
             <!-- Motif -->
-            <div class="project">
-                <div class="split">
-                    <div class="shots shots--carousel" data-aos="fade-right">
-                        <img src="./assets/motif/one-tap.webp" alt="Motif putting a brand on a photo" width="603" height="1311" loading="lazy" decoding="async">
-                        <img src="./assets/motif/whole-shoot.webp" alt="Motif branding twelve photos at once" width="603" height="1311" loading="lazy" decoding="async">
-                        <img src="./assets/motif/niches.webp" alt="Motif niche picker" width="603" height="1311" loading="lazy" decoding="async">
-                        <img src="./assets/motif/shapes.webp" alt="Motif post shapes" width="603" height="1311" loading="lazy" decoding="async">
-                        <img src="./assets/motif/stickers.webp" alt="Motif sticker maker" width="603" height="1311" loading="lazy" decoding="async">
-                        <img src="./assets/motif/preview.webp" alt="Motif video preview" width="603" height="1311" loading="lazy" decoding="async">
-                        <img src="./assets/motif/brand.webp" alt="Motif Brand page" width="603" height="1311" loading="lazy" decoding="async">
-                    </div>
-                    <div data-aos="fade-left">
-                        <h3 class="project-title-lg">Motif</h3>
-                        <p class="project-lead">My newest app, for creators who want every post to look like theirs. You set up your brand once,
-                            with a logo, colours, a frame, a handle and a cut-out signature like your pet or your mug, and Motif puts it on your
-                            photos and videos in one tap, for one post or a whole shoot. The app takes on your colours as well.
-                            Everything is rendered on the device, down to stickers with holographic and metal finishes that move as you tilt
-                            your phone, and there's no account to make.</p>
-                        <div class="spec-stack">
-                            <div class="spec">
-                                <h4>Technologies</h4>
-                                <ul class="tag-list tag-list--start">
-                                    <li class="tag">Xcode</li>
-                                    <li class="tag">SwiftUI</li>
-                                    <li class="tag">SwiftData</li>
-                                    <li class="tag">CloudKit</li>
-                                    <li class="tag">Metal</li>
-                                    <li class="tag">Core Image</li>
-                                    <li class="tag">AVFoundation</li>
-                                    <li class="tag">Vision</li>
-                                    <li class="tag">Foundation Models</li>
-                                    <li class="tag">App Intents</li>
-                                    <li class="tag">RevenueCat</li>
-                                </ul>
-                            </div>
-                            <div class="spec">
-                                <h4>Features</h4>
-                                <ul class="feature-tiles">
-                                    <li><i class="fas fa-magic" aria-hidden="true"></i>Your brand in one tap</li>
-                                    <li><i class="fas fa-layer-group" aria-hidden="true"></i>Up to 50 posts at once</li>
-                                    <li><i class="fas fa-crop-alt" aria-hidden="true"></i>Every post shape</li>
-                                    <li><i class="fas fa-paw" aria-hidden="true"></i>Cut-out signatures</li>
-                                    <li><i class="fas fa-sticky-note" aria-hidden="true"></i>20 sticker finishes</li>
-                                    <li><i class="fas fa-film" aria-hidden="true"></i>Videos, loops &amp; GIFs</li>
-                                    <li><i class="fas fa-closed-captioning" aria-hidden="true"></i>On-device subtitles</li>
-                                    <li><i class="fas fa-pen-nib" aria-hidden="true"></i>On-device captions</li>
-                                    <li><i class="fas fa-images" aria-hidden="true"></i>Carousels &amp; collages</li>
-                                    <li><i class="fas fa-share-square" aria-hidden="true"></i>Share extension &amp; Siri</li>
-                                    <li><i class="fas fa-cloud" aria-hidden="true"></i>iCloud sync</li>
-                                    <li><i class="fas fa-tablet-alt" aria-hidden="true"></i>iPhone &amp; iPad layouts</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="project-cta">
-                            <!-- Swap for the App Store badge, as above, once Motif is out -->
-                            <span class="tag"><i class="fab fa-apple" aria-hidden="true"></i> Coming soon to the App Store</span>
-                            <a class="btn-ghost" href="./motif.html"><i class="fas fa-info-circle"></i> App page</a>
+            <section class="panel motif" data-app="motif">
+                <div class="panel-in">
+                    <h3><button class="panel-name" type="button" aria-expanded="false" aria-controls="motif-details">Motif</button></h3>
+                    <div class="panel-text">
+                        <p>For creators who want every post to look like theirs. Set your brand up once, then put it on photos and videos in one tap.</p>
+                        <div class="panel-links">
+                            <a class="pill" href="./motif.html">See Motif</a>
+                            <!-- Swap for the App Store link, as above, once Motif is out -->
+                            <span>Coming soon</span>
                         </div>
                     </div>
+                    <div class="panel-screens" aria-hidden="true">
+                        <div class="wall panel-wall">
+                            <div>
+                                <div class="phone"><img src="./assets/home/motif-sticker.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/motif-tap.webp" alt="" width="454" height="912" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/motif-niches.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <div class="phone"><img src="./assets/home/motif-preview.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/motif-brand.webp" alt="" width="454" height="900" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/motif-shoot.webp" alt="" width="454" height="882" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <div class="phone"><img src="./assets/home/motif-shoot.webp" alt="" width="454" height="882" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/motif-niches.webp" alt="" width="454" height="932" loading="lazy" decoding="async"></div>
+                                <div class="phone"><img src="./assets/home/motif-tap.webp" alt="" width="454" height="912" loading="lazy" decoding="async"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <img class="panel-pal" src="./assets/home/cat-sticker.webp" alt="" width="280" height="280" loading="lazy" decoding="async">
+                </div>
+            </section>
+            <div class="details motif" id="motif-details">
+                <div>
+                    <h4>What it is</h4>
+                    <p class="what">The last step before you post. You edit wherever you like, then Motif adds your logo, colours, frame, handle and signature. It fits the post to any shape and never adds a watermark of its own.</p>
+                    <p class="runs">For iPhone and iPad. No account needed. Free to start, and coming soon.</p>
+                </div>
+                <div>
+                    <h4>How it works</h4>
+                    <ol>
+                        <li><strong>Set up your brand</strong>Add a logo and Motif picks colours from it. Say what you post and it brings fonts, looks and stickers to match.</li>
+                        <li><strong>Pick your photos</strong>Do one at a time, or a whole shoot of up to 50 with Pro.</li>
+                        <li><strong>Tap brand</strong>They open with your brand already on. Swap the look or change any part of it.</li>
+                        <li><strong>Check and share</strong>Motif warns you if your branding covers a face. Then save it or send it on.</li>
+                    </ol>
+                </div>
+                <div>
+                    <h4>How it's made</h4>
+                    <dl>
+                        <div><dt>SwiftUI, SwiftData and CloudKit</dt><dd>The app itself, with your brand synced through your own iCloud.</dd></div>
+                        <div><dt>Metal and Core Image</dt><dd>Draw the looks and the 20 sticker finishes, all on the device.</dd></div>
+                        <div><dt>AVFoundation</dt><dd>Handles the videos, loops and GIFs.</dd></div>
+                        <div><dt>Vision</dt><dd>Cuts out signatures and spots faces.</dd></div>
+                        <div><dt>Foundation Models</dt><dd>Writes captions on the device, with Apple Intelligence.</dd></div>
+                        <div><dt>App Intents</dt><dd>Lets you ask Siri to brand your latest photo.</dd></div>
+                        <div><dt>RevenueCat</dt><dd>Looks after the Pro subscription.</dd></div>
+                    </dl>
                 </div>
             </div>
 
-            <!-- University Project -->
-            <div class="project">
-                <div class="section-head" data-aos="fade-up">
-                <div class="eyebrow"></div>
-                <h2>Other Stuff</h2>
-                <p>A few other projects either during university, old projects I worked on or sub-projects.</p>
-            </div>
-                <div class="split">
-                    <video data-aos="fade-right" autoplay loop muted playsinline controls>
-                        <source src="./assets/Project-Demo.m4v" type="video/mp4" />
-                    </video>
-                    <div data-aos="fade-left">
-                        <h3 class="project-title-lg">University Project</h3>
-                        <p class="project-lead">My final year project: an iOS app that identifies mobile vulnerabilities and reports them to the user - combining mobile development and cyber security. It checks for weak passwords, unsecured WiFi and open ports, connected Bluetooth devices, and scans files for potentially malicious content.</p>
-                        <div class="spec-stack">
-                            <div class="spec">
-                                <h4>Technologies</h4>
-                                <ul class="tag-list tag-list--start">
-                                    <li class="tag">Visual Studio</li>
-                                    <li class="tag">Xamarin.iOS in C#</li>
-                                    <li class="tag">UIKit</li>
-                                    <li class="tag">CloudKit</li>
-                                    <li class="tag">CoreBluetooth</li>
-                                    <li class="tag">MobileCoreServices</li>
-                                </ul>
-                            </div>
-                            <div class="spec">
-                                <h4>Features</h4>
-                                <ul class="feature-tiles">
-                                    <li><i class="fas fa-key" aria-hidden="true"></i>Password strength checker</li>
-                                    <li><i class="fas fa-network-wired" aria-hidden="true"></i>Port scanner</li>
-                                    <li><i class="fas fa-file-alt" aria-hidden="true"></i>File checker</li>
-                                    <li><i class="fab fa-bluetooth-b" aria-hidden="true"></i>Bluetooth scanner</li>
-                                    <li><i class="fas fa-graduation-cap" aria-hidden="true"></i>Safety education</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Where's Wally -->
-            <div class="project">
-                <div class="split">
-                    <video data-aos="fade-right" autoplay loop muted playsinline controls>
-                        <source src="./assets/Wally-Project.mp4" type="video/mp4" />
-                    </video>
-                    <div data-aos="fade-left">
-                        <h3 class="project-title-lg">Where's Wally?</h3>
-                        <p class="project-lead">My second year Object Oriented Programming assignment: used to apply OOP principles to programmatically find Wally in a black and white image.
-                            The program cross-references the pixel values of a Wally reference against the scene, then outputs the scene with Wally's likely location shaded.</p>
-                        <div class="spec-stack">
-                            <div class="spec">
-                                <h4>Technologies</h4>
-                                <ul class="tag-list tag-list--start">
-                                    <li class="tag">Visual Studio</li>
-                                    <li class="tag">C++</li>
-                                    <li class="tag">2D Matrices</li>
-                                    <li class="tag">Polymorphism</li>
-                                </ul>
-                            </div>
-                            <div class="spec">
-                                <h4>Features</h4>
-                                <ul class="feature-tiles">
-                                    <li><i class="fas fa-search" aria-hidden="true"></i>Finds Wally in the scene</li>
-                                    <li><i class="fas fa-lightbulb" aria-hidden="true"></i>Where's Wally facts</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
+
+    <!-- ---------------- BEFORE THE APPS (After work) ---------------- -->
+    <section class="earlier wrap only-eve">
+        <h2 class="big">Before the apps</h2>
+        <div class="earlier-grid">
+            <article>
+                <img src="./assets/home/vulnerability-checker.webp" alt="The password strength checker running in the iPhone simulator" width="1000" height="950" loading="lazy" decoding="async">
+                <h3>Mobile vulnerability checker</h3>
+                <p>My final year project, an iOS app in C# that checks passwords, WiFi, ports, Bluetooth and files for security problems.</p>
+                <a href="./assets/Project-Demo.m4v">Watch the demo</a>
+            </article>
+            <article>
+                <img class="from-corner" src="./assets/home/wheres-wally.webp" alt="Console output after the program has found Wally" width="1100" height="608" loading="lazy" decoding="async">
+                <h3>Where's Wally?</h3>
+                <p>A second year C++ assignment that finds Wally in a scene by comparing pixels, then shades the spot.</p>
+                <a href="./assets/Wally-Project.mp4">Watch the demo</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- ---------------- SWITCH OVER ---------------- -->
+    <section class="band">
+        <div class="wrap only-day">
+            <h2 class="big">It looks different here after dark</h2>
+            <button type="button" data-mode="eve">See after work</button>
+        </div>
+        <div class="wrap only-eve">
+            <h2 class="big">I'm a data analyst when the sun's up</h2>
+            <button type="button" data-mode="day">See my day job</button>
+        </div>
+    </section>
+
+    </main>
 
     <!-- ---------------- CONTACT ---------------- -->
-    <section class="section" id="contact-me">
-        <div class="app-wrap">
-            <div class="section-head" data-aos="fade-up">
-                <div class="eyebrow">Contact</div>
-                <h2>Get in touch</h2>
-                <p>My other projects and work are on GitHub. Say hello on Instagram or LinkedIn.</p>
-            </div>
-            <div class="socials" data-aos="fade-up">
-                <a href="https://github.com/RMottram" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://instagram.com/ryanmottz.dev" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/ryan-mottram/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ---------------- FOOTER ---------------- -->
-    <footer class="app-footer">
-        <div class="app-wrap">
-            <small>For you eagle-eyed coders out there, yes my website colour scheme is based on the Monokai IDE theme 🤓</small><br>
-            <small>&copy; Ryan Mottram <span id="year"></span></small>
+    <footer class="contact" id="contact-me">
+        <div class="wrap">
+            <h2 class="big">Come and say hello</h2>
+            <ul>
+                <li><a href="https://github.com/RMottram">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/ryan-mottram/">LinkedIn</a></li>
+                <li><a href="https://instagram.com/ryanmottz.dev">Instagram</a></li>
+            </ul>
+            <p>&copy; Ryan Mottram <span id="year">2026</span></p>
         </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
-    <script src="./scripts/app.js"></script>
+    <script src="./scripts/home.js?v=20261228"></script>
 </body>
 </html>

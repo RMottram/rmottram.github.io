@@ -1,141 +1,17 @@
 <!DOCTYPE html>
 <!--
-  Apps directory (served at https://rmottram.github.io/apps)
-  Add a new .app-card block for each app you ship.
+  The apps directory now lives on the home page. This only sends old links
+  to https://rmottram.github.io/apps there. Safe to delete once nothing
+  points at it any more.
 -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apps - Ryan Mottram</title>
-    <meta name="description" content="Apps designed and built by Ryan Mottram.">
-
-    <link rel="canonical" href="https://rmottram.github.io/apps">
-
-    <!-- Open Graph / social previews -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://rmottram.github.io/apps">
-    <meta property="og:title" content="Apps - Ryan Mottram">
-    <meta property="og:description" content="Apps designed and built by Ryan Mottram.">
-    <meta property="og:image" content="https://rmottram.github.io/assets/og/site-og.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Apps - Ryan Mottram">
-    <meta property="og:site_name" content="Ryan Mottram">
-    <meta property="og:locale" content="en_GB">
-
-    <!-- Twitter / X card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Apps - Ryan Mottram">
-    <meta name="twitter:description" content="Apps designed and built by Ryan Mottram.">
-    <meta name="twitter:image" content="https://rmottram.github.io/assets/og/site-og.jpg">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Nunito for the page; the rest so each app card can render in its
-         own app's typeface -->
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Playpen+Sans:wght@100..800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,700..800&family=Inter:wght@400..800&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/cd101d4302.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
-    <link rel="stylesheet" href="css/app.css?v=20261228">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Apps by Ryan Mottram",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "url": "https://rmottram.github.io/juicebox",
-      "name": "JuiceBox: EV Charging Log"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "url": "https://rmottram.github.io/wisppad",
-      "name": "Wisppad"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "url": "https://rmottram.github.io/motif",
-      "name": "Motif"
-    }
-  ]
-}
-    </script>
+    <link rel="canonical" href="https://rmottram.github.io/">
+    <meta http-equiv="refresh" content="0; url=/#apps">
 </head>
-
-<body class="app-page theme-apps">
-
-    <nav class="app-nav">
-        <a class="brand" href="index.html">
-            <i class="fas fa-arrow-left"></i>
-            <span>Ryan Mottram</span>
-        </a>
-        <div class="nav-links">
-            <a href="index.html#about-me">About</a>
-            <a href="index.html#my-portfolio">Portfolio</a>
-            <a href="index.html#contact-me">Contact</a>
-        </div>
-    </nav>
-
-    <header class="hero hero--flush">
-        <div class="subtag" data-aos="fade-up">Designed and Developed by Ryan Mottram</div>
-        <h1 data-aos="fade-up" data-aos-delay="60">Apps</h1>
-        <p class="tagline" data-aos="fade-up" data-aos-delay="120">Things I've designed and built. Tap any app to see what it does.</p>
-    </header>
-
-    <section class="section section--tight">
-        <div class="app-wrap">
-            <div class="apps-grid">
-
-                <!-- JuiceBox -->
-                <a class="app-card theme-juicebox" href="juicebox.html" data-aos="fade-up" data-aos-delay="80">
-                    <img src="assets/juicebox/juicebox-icon.webp" alt="JuiceBox icon" width="512" height="512" fetchpriority="high" decoding="async">
-                    <span class="app-cat">iOS · Utility</span>
-                    <h3>JuiceBox</h3>
-                    <p>Log all your EV charging and see your costs, metrics and stats all in one app.</p>
-                    <span class="go">View app <i class="fas fa-arrow-right"></i></span>
-                </a>
-
-                <!-- Wisppad -->
-                <a class="app-card theme-wisppad" href="wisppad.html" data-aos="fade-up">
-                    <img src="assets/wisppad/wisppad-icon.webp" alt="Wisppad icon" width="512" height="512" loading="lazy" decoding="async">
-                    <span class="app-cat">iOS · Productivity</span>
-                    <h3>Wisppad</h3>
-                    <p>Impermanent notes that automatically delete after a set time, with maths, code, voice, and more.</p>
-                    <span class="go">View app <i class="fas fa-arrow-right"></i></span>
-                </a>
-
-                <!-- Motif -->
-                <a class="app-card theme-motif" href="motif.html" data-aos="fade-up" data-aos-delay="160">
-                    <img src="assets/motif/motif-icon.webp" alt="Motif icon" width="512" height="512" loading="lazy" decoding="async">
-                    <span class="app-cat">iOS · Graphics &amp; Design</span>
-                    <h3>Motif</h3>
-                    <p>Put your logo, colours, frame and signature on your photos and videos in one tap. Coming soon.</p>
-                    <span class="go">View app <i class="fas fa-arrow-right"></i></span>
-                </a>
-
-                <!-- Duplicate a block above to add the next app -->
-
-            </div>
-        </div>
-    </section>
-
-    <footer class="app-footer">
-        <div class="app-wrap">
-            <div class="socials">
-                <a href="https://github.com/RMottram" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://instagram.com/ryanmottz.dev" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/ryan-mottram/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            </div>
-            <small>&copy; Ryan Mottram <span id="year"></span></small>
-        </div>
-    </footer>
-
-    <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
-    <script src="scripts/app.js?v=20261222"></script>
+<body>
+    <p>The apps are now on the <a href="/#apps">home page</a>.</p>
 </body>
 </html>
