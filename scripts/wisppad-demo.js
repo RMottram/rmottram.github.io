@@ -1,4 +1,4 @@
-// wisppad-demo.js: the hero's note to practise on, and the kinds of note picker
+// wisppad-demo.js: the hero's note to practise on, and the pickers for kinds of note and skies
 (function () {
   var demo = document.querySelector('.wp-demo');
   var says = demo.querySelector('.wp-says');
@@ -45,6 +45,14 @@
     kind.addEventListener('click', function () {
       kinds.forEach(function (other) { other.setAttribute('aria-pressed', String(other === kind)); });
       document.querySelectorAll('.wp-made').forEach(function (made) { made.hidden = made.dataset.made !== kind.dataset.kind; });
+    });
+  });
+
+  var skies = document.querySelectorAll('.wp-sky');
+  skies.forEach(function (sky) {
+    sky.addEventListener('click', function () {
+      document.body.dataset.sky = sky.dataset.sky;
+      skies.forEach(function (other) { other.setAttribute('aria-pressed', String(other === sky)); });
     });
   });
 })();
