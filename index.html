@@ -318,7 +318,7 @@
             <div class="details wisppad" id="wisppad-details">
                 <div>
                     <h4>What it is</h4>
-                    <p class="what">A notes app for things you only need for a while. A note lasts a day unless you choose otherwise, from an hour to a week, and you can see it fading as its time runs out. There are twelve kinds, from lists and maths to voice, code and scans, each with a widget of its own. Pick a sky and the whole app changes colour.</p>
+                    <p class="what">A notes app for things you only need for a while. A note lasts a day unless you choose otherwise, from an hour to a week, and you can see it fading as its time runs out. There are twelve kinds, from lists and maths to voice, code and scans, each with a widget of its own. Wisp can sort your shopping by section, or group a meal plan by meal. Pick a sky and the whole app changes colour.</p>
                     <p class="runs">For iPhone and iPad. No account needed. Free, with an optional Pro subscription.</p>
                 </div>
                 <div>
@@ -336,6 +336,7 @@
                         <div><dt>SwiftUI and SwiftData</dt><dd>The app itself, with your notes stored on the device.</dd></div>
                         <div><dt>WidgetKit</dt><dd>Widgets, Control Centre buttons, and timers on the Lock Screen.</dd></div>
                         <div><dt>PaperKit and PencilKit</dt><dd>Doodles on iPad, with Apple Pencil or a finger.</dd></div>
+                        <div><dt>Foundation Models</dt><dd>Sorts shopping lists and meal plans on the device, with Apple Intelligence.</dd></div>
                         <div><dt>CloudKit</dt><dd>Syncs notes through your own private iCloud.</dd></div>
                         <div><dt>RevenueCat</dt><dd>Looks after the Pro subscription.</dd></div>
                         <div><dt>PostHog</dt><dd>Shows me what gets used. You can turn it off in Settings.</dd></div>
@@ -380,14 +381,14 @@
             <div class="details motif" id="motif-details">
                 <div>
                     <h4>What it is</h4>
-                    <p class="what">The last step before you post. You edit wherever you like, then Motif adds your logo, colours, frame, handle and signature. It fits the post to any shape and never adds a watermark of its own.</p>
-                    <p class="runs">For iPhone and iPad. No account needed. Free to start, and coming soon.</p>
+                    <p class="what">The last step before you post. You edit wherever you like, then Motif adds your logo, colours, frame, handle and signature. It fits the post to any shape and never puts a watermark of its own on it. You can blur a number plate, make a before and after, or join a month's photos into a carousel. Widgets show what's new, what's ready to post and what's left to shoot.</p>
+                    <p class="runs">For iPhone and iPad. No account needed. Free to start, and coming soon. A few features need Apple Intelligence: an iPhone 15 Pro, any iPhone 16 or later, or an iPad with an M1 or A17 Pro chip or later.</p>
                 </div>
                 <div>
                     <h4>How it works</h4>
                     <ol>
                         <li><strong>Set up your brand</strong>Add a logo and Motif picks colours from it. Say what you post and it brings fonts, looks and stickers to match.</li>
-                        <li><strong>Pick your photos</strong>Do one at a time, or a whole shoot of up to 50 with Pro.</li>
+                        <li><strong>Pick your photos</strong>Do one photo or video at a time, or a whole shoot of up to 50 with Pro.</li>
                         <li><strong>Tap brand</strong>They open with your brand already on. Swap the look or change any part of it.</li>
                         <li><strong>Check and share</strong>Motif warns you if your branding covers a face. Then save it or send it on.</li>
                     </ol>
@@ -395,13 +396,16 @@
                 <div>
                     <h4>How it's made</h4>
                     <dl>
-                        <div><dt>SwiftUI, SwiftData and CloudKit</dt><dd>The app itself, with your brand synced through your own iCloud.</dd></div>
-                        <div><dt>Metal and Core Image</dt><dd>Draw the looks and the 20 sticker finishes, all on the device.</dd></div>
+                        <div><dt>SwiftUI, SwiftData and CloudKit</dt><dd>The app itself, with your brand and drafts synced through your own iCloud.</dd></div>
+                        <div><dt>Metal and Core Image</dt><dd>Draw the looks, the effects and the 20 sticker finishes, all on the device.</dd></div>
                         <div><dt>AVFoundation</dt><dd>Handles the videos, loops and GIFs.</dd></div>
                         <div><dt>Vision</dt><dd>Cuts out signatures and spots faces.</dd></div>
                         <div><dt>Foundation Models</dt><dd>Writes captions on the device, with Apple Intelligence.</dd></div>
+                        <div><dt>Speech</dt><dd>Writes subtitles from what's said, on the device.</dd></div>
+                        <div><dt>WidgetKit</dt><dd>Nine widgets, and buttons for Control Centre.</dd></div>
                         <div><dt>App Intents</dt><dd>Lets you ask Siri to brand your latest photo.</dd></div>
                         <div><dt>RevenueCat</dt><dd>Looks after the Pro subscription.</dd></div>
+                        <div><dt>PostHog</dt><dd>Shows me what gets used, but only if you say yes.</dd></div>
                     </dl>
                 </div>
             </div>

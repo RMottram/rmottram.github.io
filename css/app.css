@@ -2400,7 +2400,7 @@ body.theme-wisppad::before {
 .wp-kind:hover { transform: translateY(-3px); }
 .wp-kind[aria-pressed="true"] { background: var(--wp-light); color: var(--wp-on-light); box-shadow: 0 0 16px color-mix(in srgb, var(--wp-glow) 60%, #0000); }
 .wp-kind .wp-pro { position: absolute; top: -6px; right: -2px; }
-.wp-made .wp-sheet { min-height: 290px; }
+.wp-made .wp-sheet { min-height: 314px; }   /* the tallest, the list, for the same reason as .wp-about */
 .wp-made h3 { font-size: 1.1rem; font-weight: 500; text-decoration: none; }
 .wp-key { font-weight: 700; white-space: nowrap; }
 .wp-about { min-height: 3lh; margin: 18px 4px 0; }   /* the longest caption, so switching kinds doesn't move the page */
@@ -2409,6 +2409,8 @@ body.theme-wisppad::before {
 .wp-ticks li::before { content: ""; width: 21px; height: 21px; flex: none; border: 2px solid #1a1a24cc; border-radius: 50%; }
 .wp-ticks .is-done { text-decoration: line-through; color: #1a1a24cc; }
 .wp-ticks .is-done::before { border-color: #177A48; background: #177A48 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 12.6l3.7 3.7 7.3-8'/%3E%3C/svg%3E") center / 100%; }
+.wp-sheet .wp-aisle { margin-top: 4px; color: #17693F; font-weight: 700; }
+.wp-aisle + .wp-ticks li { min-height: 32px; }
 .wp-made .wp-steps { padding-left: 1.6em; list-style: decimal; line-height: 2.1; }
 .wp-made .wp-steps ol { padding-left: 1.6em; list-style: lower-alpha; }
 .wp-sums { line-height: 2; }
